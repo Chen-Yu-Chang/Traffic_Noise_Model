@@ -1,0 +1,7 @@
+Setting,Part,Public trucks found,Field trucks found,Public cars called truck (control),Field cars called truck,Buses called truck,AUC truck vs all others,AUC truck vs public cars (control),AUC bus vs car
+"mixed in, level matched to our cars",validation (training part),16 of 20,1 of 3,12 of 20,54 of 813,9 of 51,"0.91 [0.83, 0.96]","0.57 [0.39, 0.74]","0.86 [0.81, 0.91]"
+"mixed in, level matched to our cars",test set,5 of 8,1 of 3,3 of 8,17 of 222,1 of 21,"0.83 [0.67, 0.94]","0.62 [0.33, 0.92]","0.86 [0.80, 0.91]"
+"mixed in, each clip lowered by a random 5-10 dB",validation (training part),9 of 20,1 of 3,12 of 20,94 of 813,10 of 51,"0.80 [0.69, 0.88]","0.42 [0.24, 0.60]","0.87 [0.82, 0.92]"
+"mixed in, each clip lowered by a random 5-10 dB",test set,5 of 8,0 of 3,4 of 8,34 of 222,2 of 21,"0.74 [0.61, 0.86]","0.49 [0.18, 0.77]","0.87 [0.81, 0.93]"
+"clips alone, equalised to our cars",validation (training part),17 of 20,1 of 3,13 of 20,32 of 813,4 of 51,"0.96 [0.94, 0.98]","0.58 [0.40, 0.74]","0.87 [0.82, 0.92]"
+"clips alone, equalised to our cars",test set,5 of 8,0 of 3,7 of 8,11 of 222,1 of 21,"0.88 [0.77, 0.96]","0.43 [0.15, 0.72]","0.87 [0.81, 0.92]"

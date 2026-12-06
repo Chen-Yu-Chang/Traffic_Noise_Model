@@ -1,0 +1,52 @@
+# Database + dashboard for your laptop / Host PC.
+# Easiest: from the project folder run   ./laptop.sh db-up
+# (or by hand:  cd db && docker compose up -d)
+#
+#   PostgreSQL -> port 5432 (the Jetson sends its data here)
+#   Grafana    -> http://localhost:3000 opens the Street Noise Monitor dashboard
+#
+# The tables and the dashboard are set up automatically on first start.
+services:
+  postgres:
+    image: postgres:16
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: noise
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-noise}   # set in db/.env to change it
+      POSTGRES_DB: noise
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./schema.sql:/docker-entrypoint-initdb.d/01_schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U noise -d noise"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  grafana:
+    image: grafana/grafana:11.3.0
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-noise}
+      GF_SECURITY_ADMIN_USER: admin
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_PASSWORD:-admin}
+      # anyone on the network can VIEW the dashboard without logging in (log in as admin to edit)
+      GF_AUTH_ANONYMOUS_ENABLED: "true"
+      GF_AUTH_ANONYMOUS_ORG_ROLE: Viewer
+      GF_DASHBOARDS_DEFAULT_HOME_DASHBOARD_PATH: /var/lib/grafana/dashboards/noise_monitor.json
+      GF_USERS_DEFAULT_THEME: dark
+    volumes:
+      - grafana:/var/lib/grafana
+      - ./grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./grafana/dashboards:/var/lib/grafana/dashboards:ro
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+volumes:
+  pgdata:
+  grafana:

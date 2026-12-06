@@ -1,0 +1,28 @@
+session,t,crossing,in_view,reviewed,with_review,local_time
+field1,1795556106.5014398,False,False,,False,16:35:06
+field1,1795556185.5062163,True,True,,True,16:36:25
+field1,1795556220.0103087,False,False,,False,16:37:00
+field1,1795556377.5183244,False,True,,True,16:39:37
+field1,1795556385.0188062,False,True,,True,16:39:45
+field1,1795556433.022087,False,False,,False,16:40:33
+field1,1795556440.522491,False,False,,False,16:40:40
+field1,1795556488.0276737,False,False,,False,16:41:28
+field2,1796164767.4906664,False,False,,False,17:39:27
+field2,1796164784.491345,False,True,,True,17:39:44
+field2,1796164888.9964612,False,True,,True,17:41:28
+field2,1796165262.010628,False,False,,False,17:47:42
+field2,1796165441.0047348,True,True,,True,17:50:41
+field2,1796165463.0043128,False,False,,False,17:51:03
+field2,1796165518.00366,False,False,,False,17:51:58
+field2,1796165605.0037382,True,True,,True,17:53:25
+field2,1796165667.0025702,False,True,,True,17:54:27
+field2,1796165745.502676,False,False,no bus: no vehicle in view but other vehicles can be heard,False,17:55:45
+field2,1796165879.00464,True,True,,True,17:57:59
+field2,1796165908.004002,False,False,bus present,True,17:58:28
+field2,1796165933.504272,False,False,bus present,True,17:58:53
+field2,1796165943.50442,False,False,,False,17:59:03
+field2,1796165954.5045588,False,False,,False,17:59:14
+field2,1796165961.0046341,False,False,,False,17:59:21
+field2,1796165966.504679,False,True,,True,17:59:26
+field2,1796166000.5052938,False,True,,True,18:00:00
+field2,1796166006.50541,False,True,,True,18:00:06

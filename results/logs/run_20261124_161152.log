@@ -1,0 +1,857 @@
+2026-11-24 16:11:53,164 INFO noise_monitor.camera: RealSense: RealSense D455 (serial 261522300493)
+2026-11-24 16:11:54,731 INFO noise_monitor.camera: Camera started: 848x480 @ 30 fps, depth=True
+2026-11-24 16:11:57,119 INFO noise_monitor.detector: CUDA OK: running YOLO on GPU (Orin)
+2026-11-24 16:11:57,121 INFO noise_monitor.detector: Detector ready: models/yolo11n.engine, classes=['bicycle', 'car', 'motorcycle', 'bus', 'truck']
+2026-11-24 16:11:57,129 INFO noise_monitor.database: Session 3079ed1f-81cf-4743-bf59-99760ec28fda started (collect mode)
+2026-11-24 16:11:57,685 INFO noise_monitor.database: Connected to PostgreSQL
+2026-11-24 16:11:58,969 INFO noise_monitor.audio: Audio: AUD1 stream OK on /dev/serial/by-id/usb-Silicon_Labs_CP2102_USB_to_UART_Bridge_Controller_0001-if00-port0 @ 921600
+2026-11-24 16:11:59,157 INFO noise_monitor.recorder: Recording video segment data/video/seg_20261124T211159Z.mp4
+Loading models/yolo11n.engine for TensorRT inference...
+[11/24/2026-16:11:59] [TRT] [I] Loaded engine size: 8 MiB
+[11/24/2026-16:11:59] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +0, GPU +9, now: CPU 0, GPU 14 (MiB)
+2026-11-24 16:12:09,132 INFO noise_monitor: 9.2 fps | active tracks 0 | events 0 | not counted: none | DB online, 19 queued | 63.9 dBA | mic 15997 Hz | lost 0 | crc 0 | clips 0
+2026-11-24 16:12:19,138 INFO noise_monitor: 15.0 fps | active tracks 0 | events 0 | not counted: none | DB online, 15 queued | 75.6 dBA | mic 15997 Hz | lost 0 | crc 0 | clips 0
+2026-11-24 16:12:29,153 INFO noise_monitor: 15.0 fps | active tracks 3 | events 0 | not counted: too_short 1 | DB online, 16 queued | 78.9 dBA | mic 15997 Hz | lost 0 | crc 0 | clips 0
+2026-11-24 16:12:33,091 INFO noise_monitor: Vehicle: car      #8    speed=29 km/h  closest=4.5 m  left_to_right
+2026-11-24 16:12:33,162 INFO noise_monitor.audio: Audio clip saved: car_20261124T211226_e541bfdf.wav
+2026-11-24 16:12:39,160 INFO noise_monitor: 15.0 fps | active tracks 3 | events 1 | not counted: too_short 3, stationary 2 | DB online, 13 queued | 78.3 dBA | mic 15997 Hz | lost 0 | crc 0 | clips 1
+2026-11-24 16:12:44,431 INFO noise_monitor: Vehicle: car      #15   speed=4 km/h  closest=4.3 m  left_to_right
+2026-11-24 16:12:44,495 INFO noise_monitor.audio: Audio clip saved: car_20261124T211230_42c99306.wav
+2026-11-24 16:12:48,167 INFO noise_monitor: Vehicle: car      #16   speed=4 km/h  closest=4.0 m  left_to_right
+2026-11-24 16:12:48,232 INFO noise_monitor.audio: Audio clip saved: car_20261124T211239_9ac8f18a.wav
+2026-11-24 16:12:49,164 INFO noise_monitor: 15.0 fps | active tracks 5 | events 3 | not counted: too_short 3, stationary 3 | DB online, 8 queued | 82.8 dBA | mic 15998 Hz | lost 0 | crc 0 | clips 3
+2026-11-24 16:12:50,702 INFO noise_monitor: Vehicle: car      #19   speed=5 km/h  closest=3.9 m  left_to_right
+2026-11-24 16:12:50,782 INFO noise_monitor.audio: Audio clip saved: car_20261124T211244_9cf60762.wav
+2026-11-24 16:12:52,099 INFO noise_monitor: Vehicle: car      #29   speed=? km/h  closest=18.0 m  right_to_left
+2026-11-24 16:12:52,152 INFO noise_monitor.audio: Audio clip saved: car_20261124T211246_b3bafbca.wav
+2026-11-24 16:12:59,166 INFO noise_monitor: 15.0 fps | active tracks 3 | events 5 | not counted: too_short 5, stationary 3 | DB online, 10 queued | 78.8 dBA | mic 15998 Hz | lost 0 | crc 0 | clips 5
+2026-11-24 16:13:01,059 WARNING noise_monitor.audio: 256 samples (16 ms) lost on the USB link; filled with silence
+2026-11-24 16:13:09,171 INFO noise_monitor: 15.0 fps | active tracks 3 | events 5 | not counted: too_short 7, stationary 5, no_line_crossing 2 | DB online, 12 queued | 68.9 dBA | mic 15998 Hz | lost 256 | crc 0 | clips 5
+2026-11-24 16:13:14,577 INFO noise_monitor: Vehicle: car      #23   speed=1 km/h  closest=13.1 m  left_to_right
+2026-11-24 16:13:14,617 INFO noise_monitor.audio: Audio clip saved: car_20261124T211305_f2e69454.wav
+2026-11-24 16:13:19,177 INFO noise_monitor: 15.0 fps | active tracks 4 | events 6 | not counted: too_short 11, stationary 8, no_line_crossing 2 | DB online, 15 queued | 80.4 dBA | mic 15999 Hz | lost 256 | crc 0 | clips 6
+2026-11-24 16:13:23,113 INFO noise_monitor: Vehicle: car      #68   speed=24 km/h  closest=14.7 m  right_to_left
+2026-11-24 16:13:23,174 INFO noise_monitor.audio: Audio clip saved: car_20261124T211316_a9327078.wav
+2026-11-24 16:13:23,647 INFO noise_monitor: Vehicle: car      #72   speed=42 km/h  closest=11.2 m  right_to_left
+2026-11-24 16:13:23,707 INFO noise_monitor.audio: Audio clip saved: car_20261124T211317_bb45c622.wav
+2026-11-24 16:13:24,255 WARNING noise_monitor.audio: 256 samples (16 ms) lost on the USB link; filled with silence
+2026-11-24 16:13:24,256 WARNING noise_monitor.audio: 1 corrupted audio frame(s) discarded (CRC)
+2026-11-24 16:13:28,314 INFO noise_monitor: Vehicle: car      #79   speed=44 km/h  closest=12.1 m  right_to_left
+2026-11-24 16:13:28,353 INFO noise_monitor.audio: Audio clip saved: car_20261124T211321_1bb6aa8e.wav
+2026-11-24 16:13:29,181 INFO noise_monitor: 15.0 fps | active tracks 3 | events 9 | not counted: too_short 11, stationary 9, no_line_crossing 2 | DB online, 21 queued | 71.8 dBA | mic 15999 Hz | lost 512 | crc 1 | clips 9
+2026-11-24 16:13:39,243 INFO noise_monitor: 15.0 fps | active tracks 2 | events 9 | not counted: too_short 12, stationary 10, no_line_crossing 2 | DB online, 5 queued | 86.3 dBA | mic 15999 Hz | lost 512 | crc 1 | clips 9
+2026-11-24 16:13:39,376 INFO noise_monitor: Vehicle: car      #65   speed=2 km/h  closest=18.4 m  right_to_left
+2026-11-24 16:13:39,424 INFO noise_monitor.audio: Audio clip saved: car_20261124T211326_61f61480.wav
+2026-11-24 16:13:41,187 INFO noise_monitor: Vehicle: bus      #84   speed=17 km/h  closest=15.6 m  right_to_left
+2026-11-24 16:13:41,251 INFO noise_monitor.audio: Audio clip saved: bus_20261124T211336_f74e5657.wav
+2026-11-24 16:13:45,780 INFO noise_monitor: Vehicle: car      #90   speed=39 km/h  closest=13.7 m  right_to_left
+2026-11-24 16:13:45,838 INFO noise_monitor.audio: Audio clip saved: car_20261124T211339_42a446d7.wav
+2026-11-24 16:13:48,448 INFO noise_monitor: Vehicle: car      #102  speed=40 km/h  closest=14.7 m  right_to_left
+2026-11-24 16:13:48,515 INFO noise_monitor.audio: Audio clip saved: car_20261124T211342_be2a2c19.wav
+2026-11-24 16:13:49,247 INFO noise_monitor: 15.0 fps | active tracks 0 | events 13 | not counted: too_short 16, stationary 12, no_line_crossing 3 | DB online, 11 queued | 68.2 dBA | mic 15999 Hz | lost 512 | crc 1 | clips 13
+2026-11-24 16:13:53,143 INFO noise_monitor.audio: Audio clip saved: background_20261124T211348_9f0294d6.wav
+2026-11-24 16:13:59,252 INFO noise_monitor: 15.0 fps | active tracks 0 | events 13 | not counted: too_short 16, stationary 12, no_line_crossing 3 | DB online, 8 queued | 66.5 dBA | mic 15999 Hz | lost 512 | crc 1 | clips 14
+2026-11-24 16:14:09,255 INFO noise_monitor: 15.0 fps | active tracks 0 | events 13 | not counted: too_short 16, stationary 12, no_line_crossing 3 | DB online, 31 queued | 66.5 dBA | mic 15999 Hz | lost 512 | crc 1 | clips 14
+2026-11-24 16:14:19,265 INFO noise_monitor: 15.0 fps | active tracks 0 | events 13 | not counted: too_short 16, stationary 12, no_line_crossing 3 | DB online, 88 queued | 77.9 dBA | mic 16000 Hz | lost 512 | crc 1 | clips 14
+2026-11-24 16:14:25,933 INFO noise_monitor: Vehicle: car      #115  speed=51 km/h  closest=3.9 m  left_to_right
+2026-11-24 16:14:25,995 INFO noise_monitor.audio: Audio clip saved: car_20261124T211420_15dfe737.wav
+2026-11-24 16:14:29,275 INFO noise_monitor: 15.0 fps | active tracks 2 | events 14 | not counted: too_short 16, stationary 12, no_line_crossing 3 | DB online, 28 queued | 80.3 dBA | mic 16000 Hz | lost 512 | crc 1 | clips 15
+2026-11-24 16:14:32,477 INFO noise_monitor: Vehicle: car      #119  speed=40 km/h  closest=14.6 m  right_to_left
+2026-11-24 16:14:32,548 INFO noise_monitor.audio: Audio clip saved: car_20261124T211425_eae2f2e7.wav
+2026-11-24 16:14:39,014 INFO noise_monitor: Vehicle: car      #123  speed=30 km/h  closest=12.9 m  right_to_left
+2026-11-24 16:14:39,058 INFO noise_monitor.audio: Audio clip saved: car_20261124T211431_4f9dfede.wav
+2026-11-24 16:14:39,346 INFO noise_monitor: 15.0 fps | active tracks 4 | events 16 | not counted: too_short 16, stationary 13, no_line_crossing 3 | DB online, 76 queued | 81.7 dBA | mic 16000 Hz | lost 512 | crc 1 | clips 16
+2026-11-24 16:14:41,214 INFO noise_monitor: Vehicle: car      #125  speed=32 km/h  closest=14.6 m  right_to_left
+2026-11-24 16:14:41,258 INFO noise_monitor.audio: Audio clip saved: car_20261124T211433_33c9004d.wav
+2026-11-24 16:14:42,721 WARNING noise_monitor.audio: 256 samples (16 ms) lost on the USB link; filled with silence
+2026-11-24 16:14:42,722 WARNING noise_monitor.audio: 1 corrupted audio frame(s) discarded (CRC)
+2026-11-24 16:14:43,741 INFO noise_monitor: Vehicle: car      #127  speed=28 km/h  closest=13.9 m  right_to_left
+2026-11-24 16:14:43,811 INFO noise_monitor.audio: Audio clip saved: car_20261124T211434_01270de7.wav
+2026-11-24 16:14:43,939 INFO noise_monitor: Vehicle: car      #133  speed=51 km/h  closest=11.2 m  right_to_left
+2026-11-24 16:14:43,988 INFO noise_monitor.audio: Audio clip saved: car_20261124T211438_503b7cb0.wav
+2026-11-24 16:14:49,347 INFO noise_monitor: 15.0 fps | active tracks 1 | events 19 | not counted: too_short 18, stationary 16, no_line_crossing 3 | DB online, 18 queued | 79.1 dBA | mic 15999 Hz | lost 768 | crc 2 | clips 20
+2026-11-24 16:14:51,544 INFO noise_monitor: Vehicle: car      #137  speed=40 km/h  closest=14.5 m  right_to_left
+2026-11-24 16:14:51,599 INFO noise_monitor.audio: Audio clip saved: car_20261124T211443_4f0be993.wav
+2026-11-24 16:14:56,954 INFO noise_monitor: Vehicle: car      #142  speed=39 km/h  closest=13.7 m  right_to_left
+2026-11-24 16:14:57,018 INFO noise_monitor.audio: Audio clip saved: car_20261124T211451_3f7c0530.wav
+2026-11-24 16:14:57,689 INFO noise_monitor: Vehicle: car      #143  speed=52 km/h  closest=9.8 m  right_to_left
+2026-11-24 16:14:57,737 INFO noise_monitor.audio: Audio clip saved: car_20261124T211451_45d16252.wav
+2026-11-24 16:14:59,224 INFO noise_monitor: Vehicle: car      #151  speed=36 km/h  closest=3.2 m  left_to_right
+2026-11-24 16:14:59,277 INFO noise_monitor.audio: Audio clip saved: car_20261124T211453_d1161afd.wav
+2026-11-24 16:14:59,356 INFO noise_monitor: 15.0 fps | active tracks 3 | events 23 | not counted: too_short 18, stationary 17, no_line_crossing 4 | DB online, 27 queued | 82.5 dBA | mic 15999 Hz | lost 768 | crc 2 | clips 23
+2026-11-24 16:15:04,893 INFO noise_monitor: Vehicle: car      #165  speed=41 km/h  closest=14.9 m  right_to_left
+2026-11-24 16:15:04,944 INFO noise_monitor.audio: Audio clip saved: car_20261124T211457_9e05a641.wav
+2026-11-24 16:15:07,562 INFO noise_monitor: Vehicle: car      #169  speed=39 km/h  closest=14.3 m  right_to_left
+2026-11-24 16:15:07,615 INFO noise_monitor.audio: Audio clip saved: car_20261124T211459_bbd27bb7.wav
+2026-11-24 16:15:08,162 INFO noise_monitor: Vehicle: car      #174  speed=37 km/h  closest=14.7 m  right_to_left
+2026-11-24 16:15:08,202 INFO noise_monitor.audio: Audio clip saved: car_20261124T211501_b9e519a5.wav
+2026-11-24 16:15:09,362 INFO noise_monitor: Vehicle: car      #177  speed=46 km/h  closest=3.4 m  left_to_right
+2026-11-24 16:15:09,363 INFO noise_monitor: 15.0 fps | active tracks 2 | events 27 | not counted: too_short 21, stationary 19, no_line_crossing 4 | DB online, 32 queued | 82.4 dBA | mic 15999 Hz | lost 768 | crc 2 | clips 27
+2026-11-24 16:15:09,430 INFO noise_monitor.audio: Audio clip saved: car_20261124T211503_63a11410.wav
+2026-11-24 16:15:12,897 INFO noise_monitor: Vehicle: car      #182  speed=37 km/h  closest=16.7 m  right_to_left
+2026-11-24 16:15:12,959 INFO noise_monitor.audio: Audio clip saved: car_20261124T211505_63cd8741.wav
+2026-11-24 16:15:14,499 INFO noise_monitor: Vehicle: car      #187  speed=36 km/h  closest=14.1 m  right_to_left
+2026-11-24 16:15:14,566 INFO noise_monitor.audio: Audio clip saved: car_20261124T211508_0063c987.wav
+2026-11-24 16:15:17,567 INFO noise_monitor: Vehicle: car      #197  speed=30 km/h  closest=17.8 m  right_to_left
+2026-11-24 16:15:17,651 INFO noise_monitor.audio: Audio clip saved: car_20261124T211511_820b19f2.wav
+2026-11-24 16:15:18,901 INFO noise_monitor: Vehicle: car      #201  speed=41 km/h  closest=11.6 m  right_to_left
+2026-11-24 16:15:18,962 INFO noise_monitor.audio: Audio clip saved: car_20261124T211512_68a028aa.wav
+2026-11-24 16:15:19,367 INFO noise_monitor: 15.0 fps | active tracks 5 | events 31 | not counted: too_short 23, stationary 20, no_line_crossing 5 | DB online, 26 queued | 80.4 dBA | mic 15999 Hz | lost 768 | crc 2 | clips 31
+2026-11-24 16:15:22,346 WARNING noise_monitor.audio: 1 corrupted audio frame(s) discarded (CRC)
+2026-11-24 16:15:22,375 WARNING noise_monitor.audio: 256 samples (16 ms) lost on the USB link; filled with silence
+2026-11-24 16:15:22,503 INFO noise_monitor: Vehicle: car      #212  speed=31 km/h  closest=14.0 m  right_to_left
+2026-11-24 16:15:22,544 INFO noise_monitor.audio: Audio clip saved: car_20261124T211516_af6f1a55.wav
+2026-11-24 16:15:26,105 INFO noise_monitor: Vehicle: car      #218  speed=32 km/h  closest=11.1 m  right_to_left
+2026-11-24 16:15:26,166 INFO noise_monitor.audio: Audio clip saved: car_20261124T211517_eb91b94b.wav
+2026-11-24 16:15:27,109 INFO noise_monitor: Vehicle: car      #226  speed=38 km/h  closest=13.2 m  right_to_left
+2026-11-24 16:15:27,165 INFO noise_monitor.audio: Audio clip saved: car_20261124T211520_2ad9f234.wav
+2026-11-24 16:15:27,262 WARNING noise_monitor.audio: 256 samples (16 ms) lost on the USB link; filled with silence
+2026-11-24 16:15:27,263 WARNING noise_monitor.audio: 1 corrupted audio frame(s) discarded (CRC)
+2026-11-24 16:15:29,438 INFO noise_monitor: 15.0 fps | active tracks 9 | events 34 | not counted: too_short 25, stationary 23, no_line_crossing 5 | DB online, 18 queued | 70.0 dBA | mic 15999 Hz | lost 1280 | crc 4 | clips 35
+2026-11-24 16:15:29,973 INFO noise_monitor: Vehicle: car      #231  speed=35 km/h  closest=13.0 m  right_to_left
+2026-11-24 16:15:30,034 INFO noise_monitor.audio: Audio clip saved: car_20261124T211522_72f2c7b0.wav
+2026-11-24 16:15:31,364 INFO noise_monitor: Vehicle: car      #238  speed=34 km/h  closest=14.9 m  right_to_left
+2026-11-24 16:15:31,415 INFO noise_monitor.audio: Audio clip saved: car_20261124T211525_c408764c.wav
+2026-11-24 16:15:37,783 INFO noise_monitor.audio: Audio clip saved: background_20261124T211532_a9ca5c9e.wav
+2026-11-24 16:15:39,499 INFO noise_monitor: 15.0 fps | active tracks 0 | events 36 | not counted: too_short 28, stationary 27, no_line_crossing 5 | DB online, 20 queued | 69.7 dBA | mic 15999 Hz | lost 1280 | crc 4 | clips 38
+2026-11-24 16:15:49,513 INFO noise_monitor: 15.0 fps | active tracks 3 | events 36 | not counted: too_short 28, stationary 28, no_line_crossing 5 | DB online, 10 queued | 72.7 dBA | mic 15999 Hz | lost 1280 | crc 4 | clips 38
+2026-11-24 16:15:53,919 INFO noise_monitor: Vehicle: car      #261  speed=18 km/h  closest=3.4 m  left_to_right
+2026-11-24 16:15:53,968 INFO noise_monitor.audio: Audio clip saved: car_20261124T211546_56d759c4.wav
+2026-11-24 16:15:59,585 INFO noise_monitor: 15.0 fps | active tracks 3 | events 37 | not counted: too_short 34, stationary 32, no_line_crossing 5 | DB online, 13 queued | 72.2 dBA | mic 15999 Hz | lost 1280 | crc 4 | clips 39
+2026-11-24 16:15:59,773 WARNING noise_monitor.audio: 256 samples (16 ms) lost on the USB link; filled with silence
+2026-11-24 16:16:05,181 INFO noise_monitor: Vehicle: bus      #259  speed=5 km/h  closest=3.2 m  left_to_right
+2026-11-24 16:16:05,226 INFO noise_monitor.audio: Audio clip saved: bus_20261124T211551_1b099967.wav
+2026-11-24 16:16:09,591 INFO noise_monitor: 15.0 fps | active tracks 6 | events 38 | not counted: too_short 40, stationary 32, no_line_crossing 6 | DB online, 39 queued | 76.9 dBA | mic 15999 Hz | lost 1536 | crc 4 | clips 40
+2026-11-24 16:16:16,797 INFO noise_monitor: Vehicle: car      #297  speed=23 km/h  closest=15.2 m  right_to_left
+2026-11-24 16:16:16,861 INFO noise_monitor.audio: Audio clip saved: car_20261124T211606_f4102341.wav
+2026-11-24 16:16:19,594 INFO noise_monitor: 15.0 fps | active tracks 6 | events 39 | not counted: too_short 46, stationary 34, no_line_crossing 6 | DB online, 14 queued | 87.0 dBA | mic 15999 Hz | lost 1536 | crc 4 | clips 41
+2026-11-24 16:16:22,534 INFO noise_monitor: Vehicle: car      #323  speed=53 km/h  closest=3.6 m  left_to_right
+2026-11-24 16:16:22,585 INFO noise_monitor.audio: Audio clip saved: car_20261124T211616_1bbee5d0.wav
+2026-11-24 16:16:23,868 INFO noise_monitor: Vehicle: car      #308  speed=17 km/h  closest=13.9 m  right_to_left
+2026-11-24 16:16:23,915 INFO noise_monitor.audio: Audio clip saved: car_20261124T211612_036119e9.wav
+2026-11-24 16:16:28,536 INFO noise_monitor: Vehicle: car      #312  speed=17 km/h  closest=14.8 m  right_to_left
+2026-11-24 16:16:28,592 INFO noise_monitor.audio: Audio clip saved: car_20261124T211618_226be622.wav
+2026-11-24 16:16:29,469 INFO noise_monitor: Vehicle: truck    #329  speed=18 km/h  closest=15.1 m  right_to_left
+2026-11-24 16:16:29,507 INFO noise_monitor.audio: Audio clip saved: truck_20261124T211622_af43fc9c.wav
+2026-11-24 16:16:29,600 INFO noise_monitor: 15.0 fps | active tracks 1 | events 43 | not counted: too_short 49, stationary 39, no_line_crossing 6 | DB online, 14 queued | 77.2 dBA | mic 15999 Hz | lost 1536 | crc 4 | clips 44
+2026-11-24 16:16:35,740 INFO noise_monitor: Vehicle: car      #334  speed=21 km/h  closest=14.5 m  right_to_left
+2026-11-24 16:16:35,796 INFO noise_monitor.audio: Audio clip saved: car_20261124T211626_02de0fee.wav
+2026-11-24 16:16:38,931 INFO noise_monitor: Vehicle: truck    #341  speed=40 km/h  closest=11.0 m  right_to_left
+2026-11-24 16:16:39,006 INFO noise_monitor: Vehicle: car      #339  speed=37 km/h  closest=14.7 m  right_to_left
+2026-11-24 16:16:39,012 INFO noise_monitor.audio: Audio clip saved: truck_20261124T211633_8aeba172.wav
+2026-11-24 16:16:39,041 INFO noise_monitor.audio: Audio clip saved: car_20261124T211632_c4cc3f8a.wav
+2026-11-24 16:16:39,606 INFO noise_monitor: 15.0 fps | active tracks 1 | events 46 | not counted: too_short 51, stationary 40, no_line_crossing 6 | DB online, 25 queued | 76.3 dBA | mic 15998 Hz | lost 1536 | crc 4 | clips 48
+2026-11-24 16:16:49,612 INFO noise_monitor: 15.0 fps | active tracks 3 | events 46 | not counted: too_short 51, stationary 40, no_line_crossing 6 | DB online, 21 queued | 89.8 dBA | mic 15998 Hz | lost 1536 | crc 4 | clips 48
+2026-11-24 16:16:53,481 INFO noise_monitor: Vehicle: bus      #348  speed=24 km/h  closest=14.9 m  right_to_left
+2026-11-24 16:16:53,533 INFO noise_monitor.audio: Audio clip saved: bus_20261124T211648_722684b6.wav
+2026-11-24 16:16:58,151 INFO noise_monitor: Vehicle: car      #350  speed=41 km/h  closest=14.4 m  right_to_left
+2026-11-24 16:16:58,226 INFO noise_monitor.audio: Audio clip saved: car_20261124T211651_d7324810.wav
+2026-11-24 16:16:59,175 INFO noise_monitor.recorder: Recording video segment data/video/seg_20261124T211659Z.mp4
+2026-11-24 16:16:59,226 INFO noise_monitor: Vehicle: car      #355  speed=51 km/h  closest=11.0 m  right_to_left
+2026-11-24 16:16:59,289 INFO noise_monitor.audio: Audio clip saved: car_20261124T211652_2fa085ec.wav
+2026-11-24 16:16:59,618 INFO noise_monitor: 15.0 fps | active tracks 5 | events 49 | not counted: too_short 53, stationary 43, no_line_crossing 6 | DB online, 18 queued | 83.7 dBA | mic 15998 Hz | lost 1536 | crc 4 | clips 50
+2026-11-24 16:17:03,678 INFO noise_monitor: Vehicle: car      #369  speed=39 km/h  closest=13.9 m  right_to_left
+2026-11-24 16:17:03,762 INFO noise_monitor.audio: Audio clip saved: car_20261124T211656_b1c30d55.wav
+2026-11-24 16:17:04,021 INFO noise_monitor: Vehicle: truck    #376  speed=50 km/h  closest=10.2 m  right_to_left
+2026-11-24 16:17:04,073 INFO noise_monitor.audio: Audio clip saved: truck_20261124T211658_10c51368.wav
+2026-11-24 16:17:09,620 INFO noise_monitor: 15.0 fps | active tracks 1 | events 51 | not counted: too_short 54, stationary 47, no_line_crossing 7 | DB online, 10 queued | 71.6 dBA | mic 15998 Hz | lost 1536 | crc 4 | clips 53
+2026-11-24 16:17:19,625 INFO noise_monitor: 15.0 fps | active tracks 1 | events 51 | not counted: too_short 54, stationary 47, no_line_crossing 7 | DB online, 12 queued | 64.3 dBA | mic 15999 Hz | lost 1536 | crc 4 | clips 53
+2026-11-24 16:17:29,687 INFO noise_monitor: 15.0 fps | active tracks 1 | events 51 | not counted: too_short 54, stationary 47, no_line_crossing 7 | DB online, 15 queued | 64.7 dBA | mic 15999 Hz | lost 1536 | crc 4 | clips 53
+2026-11-24 16:17:34,165 INFO noise_monitor: Vehicle: bicycle  #398  speed=14 km/h  closest=1.6 m  left_to_right
+2026-11-24 16:17:34,234 INFO noise_monitor.audio: Audio clip saved: bicycle_20261124T211728_924c771d.wav
+2026-11-24 16:17:39,690 INFO noise_monitor: 15.0 fps | active tracks 1 | events 52 | not counted: too_short 55, stationary 48, no_line_crossing 7 | DB online, 17 queued | 67.8 dBA | mic 15999 Hz | lost 1536 | crc 4 | clips 54
+2026-11-24 16:17:49,702 INFO noise_monitor: 15.0 fps | active tracks 2 | events 52 | not counted: too_short 55, stationary 48, no_line_crossing 7 | DB online, 19 queued | 79.1 dBA | mic 15999 Hz | lost 1536 | crc 4 | clips 54
+2026-11-24 16:17:56,860 WARNING noise_monitor.audio: 256 samples (16 ms) lost on the USB link; filled with silence
+2026-11-24 16:17:59,707 INFO noise_monitor: 15.0 fps | active tracks 6 | events 52 | not counted: too_short 55, stationary 49, no_line_crossing 8 | DB online, 15 queued | 79.2 dBA | mic 15999 Hz | lost 1792 | crc 4 | clips 54
+2026-11-24 16:18:00,045 INFO noise_monitor: Vehicle: car      #406  speed=21 km/h  closest=17.0 m  right_to_left
+2026-11-24 16:18:00,115 INFO noise_monitor.audio: Audio clip saved: car_20261124T211752_7dd235c0.wav
+2026-11-24 16:18:02,848 INFO noise_monitor: Vehicle: car      #400  speed=20 km/h  closest=13.4 m  right_to_left
+2026-11-24 16:18:02,906 INFO noise_monitor.audio: Audio clip saved: car_20261124T211748_959d6594.wav
+2026-11-24 16:18:05,112 INFO noise_monitor: Vehicle: car      #408  speed=45 km/h  closest=3.7 m  left_to_right
+2026-11-24 16:18:05,180 INFO noise_monitor.audio: Audio clip saved: car_20261124T211759_ae4dce42.wav
+2026-11-24 16:18:07,980 INFO noise_monitor: Vehicle: car      #417  speed=44 km/h  closest=3.6 m  left_to_right
+2026-11-24 16:18:08,038 INFO noise_monitor.audio: Audio clip saved: car_20261124T211802_b496d2f8.wav
+2026-11-24 16:18:09,312 INFO noise_monitor: Vehicle: car      #407  speed=23 km/h  closest=15.1 m  right_to_left
+2026-11-24 16:18:09,354 INFO noise_monitor.audio: Audio clip saved: car_20261124T211757_b16e9329.wav
+2026-11-24 16:18:09,711 INFO noise_monitor: 15.0 fps | active tracks 7 | events 57 | not counted: too_short 57, stationary 50, no_line_crossing 8 | DB online, 21 queued | 85.4 dBA | mic 16000 Hz | lost 1792 | crc 4 | clips 59
+2026-11-24 16:18:10,914 INFO noise_monitor: Vehicle: car      #423  speed=45 km/h  closest=4.2 m  left_to_right
+2026-11-24 16:18:10,960 INFO noise_monitor.audio: Audio clip saved: car_20261124T211805_3635214d.wav
+2026-11-24 16:18:13,712 WARNING noise_monitor.audio: 1 corrupted audio frame(s) discarded (CRC)
+2026-11-24 16:18:13,741 WARNING noise_monitor.audio: 256 samples (16 ms) lost on the USB link; filled with silence
+2026-11-24 16:18:13,782 INFO noise_monitor: Vehicle: car      #433  speed=39 km/h  closest=3.4 m  left_to_right
+2026-11-24 16:18:13,824 INFO noise_monitor.audio: Audio clip saved: car_20261124T211808_d3f5b6ea.wav
+2026-11-24 16:18:18,650 INFO noise_monitor: Vehicle: car      #466  speed=41 km/h  closest=3.5 m  left_to_right
+2026-11-24 16:18:18,694 INFO noise_monitor.audio: Audio clip saved: car_20261124T211812_37d944a1.wav
+2026-11-24 16:18:19,253 INFO noise_monitor: Vehicle: car      #419  speed=16 km/h  closest=14.0 m  right_to_left
+2026-11-24 16:18:19,330 INFO noise_monitor.audio: Audio clip saved: car_20261124T211802_e8dd3c8f.wav
+2026-11-24 16:18:19,716 INFO noise_monitor: 15.0 fps | active tracks 13 | events 61 | not counted: too_short 63, stationary 55, no_line_crossing 9 | DB online, 27 queued | 88.1 dBA | mic 16000 Hz | lost 2048 | crc 5 | clips 63
+2026-11-24 16:18:21,317 INFO noise_monitor: Vehicle: truck    #487  speed=28 km/h  closest=3.8 m  left_to_right
+2026-11-24 16:18:21,368 INFO noise_monitor.audio: Audio clip saved: truck_20261124T211815_52266504.wav
+2026-11-24 16:18:22,119 INFO noise_monitor: Vehicle: car      #430  speed=8 km/h  closest=13.4 m  right_to_left
+2026-11-24 16:18:22,193 INFO noise_monitor.audio: Audio clip saved: car_20261124T211806_8106f528.wav
+2026-11-24 16:18:24,655 INFO noise_monitor: Vehicle: car      #504  speed=39 km/h  closest=3.2 m  left_to_right
+2026-11-24 16:18:24,701 INFO noise_monitor.audio: Audio clip saved: car_20261124T211818_2707075f.wav
+2026-11-24 16:18:29,188 INFO noise_monitor: Vehicle: car      #469  speed=6 km/h  closest=13.7 m  right_to_left
+2026-11-24 16:18:29,231 INFO noise_monitor.audio: Audio clip saved: car_20261124T211820_211fe97f.wav
+2026-11-24 16:18:29,721 INFO noise_monitor: 15.0 fps | active tracks 7 | events 65 | not counted: too_short 72, stationary 60, no_line_crossing 11 | DB online, 25 queued | 82.4 dBA | mic 16000 Hz | lost 2048 | crc 5 | clips 67
+2026-11-24 16:18:31,258 INFO noise_monitor: Vehicle: car      #514  speed=14 km/h  closest=14.5 m  right_to_left
+2026-11-24 16:18:31,314 INFO noise_monitor.audio: Audio clip saved: car_20261124T211823_f207a195.wav
+2026-11-24 16:18:31,923 INFO noise_monitor: Vehicle: car      #527  speed=18 km/h  closest=12.6 m  right_to_left
+2026-11-24 16:18:31,992 INFO noise_monitor.audio: Audio clip saved: car_20261124T211826_10d3871c.wav
+2026-11-24 16:18:33,194 INFO noise_monitor: Vehicle: car      #524  speed=18 km/h  closest=14.4 m  right_to_left
+2026-11-24 16:18:33,262 INFO noise_monitor.audio: Audio clip saved: car_20261124T211825_69b5e0ea.wav
+2026-11-24 16:18:38,259 INFO noise_monitor: Vehicle: car      #546  speed=61 km/h  closest=15.1 m  right_to_left
+2026-11-24 16:18:38,321 INFO noise_monitor.audio: Audio clip saved: car_20261124T211832_40875755.wav
+2026-11-24 16:18:39,724 INFO noise_monitor: 15.0 fps | active tracks 10 | events 69 | not counted: too_short 74, stationary 65, no_line_crossing 13 | DB online, 5 queued | 88.0 dBA | mic 16000 Hz | lost 2048 | crc 5 | clips 71
+2026-11-24 16:18:40,660 INFO noise_monitor: Vehicle: car      #551  speed=55 km/h  closest=3.8 m  left_to_right
+2026-11-24 16:18:40,721 INFO noise_monitor.audio: Audio clip saved: car_20261124T211835_4ee44087.wav
+2026-11-24 16:18:40,926 INFO noise_monitor: Vehicle: car      #534  speed=13 km/h  closest=19.2 m  right_to_left
+2026-11-24 16:18:40,991 INFO noise_monitor.audio: Audio clip saved: car_20261124T211828_c1dd28f6.wav
+2026-11-24 16:18:45,193 INFO noise_monitor: Vehicle: car      #578  speed=38 km/h  closest=9.5 m  right_to_left
+2026-11-24 16:18:45,274 INFO noise_monitor.audio: Audio clip saved: car_20261124T211839_c225951b.wav
+2026-11-24 16:18:48,797 INFO noise_monitor: Vehicle: car      #595  speed=40 km/h  closest=10.2 m  right_to_left
+2026-11-24 16:18:48,861 INFO noise_monitor.audio: Audio clip saved: car_20261124T211843_ab5a4223.wav
+2026-11-24 16:18:49,729 INFO noise_monitor: 15.0 fps | active tracks 3 | events 73 | not counted: too_short 76, stationary 71, no_line_crossing 17 | DB online, 29 queued | 75.7 dBA | mic 16000 Hz | lost 2048 | crc 5 | clips 74
+2026-11-24 16:18:59,733 INFO noise_monitor: 15.0 fps | active tracks 2 | events 73 | not counted: too_short 78, stationary 73, no_line_crossing 17 | DB online, 14 queued | 76.9 dBA | mic 16000 Hz | lost 2048 | crc 5 | clips 75
+2026-11-24 16:19:09,738 INFO noise_monitor: 15.0 fps | active tracks 6 | events 73 | not counted: too_short 84, stationary 76, no_line_crossing 18 | DB online, 16 queued | 74.6 dBA | mic 16000 Hz | lost 2048 | crc 5 | clips 75
+2026-11-24 16:19:15,208 INFO noise_monitor: Vehicle: truck    #617  speed=4 km/h  closest=2.3 m  left_to_right
+2026-11-24 16:19:15,277 INFO noise_monitor.audio: Audio clip saved: truck_20261124T211901_11ae608d.wav
+2026-11-24 16:19:19,741 INFO noise_monitor: 15.0 fps | active tracks 2 | events 74 | not counted: too_short 89, stationary 78, no_line_crossing 18 | DB online, 18 queued | 77.8 dBA | mic 16000 Hz | lost 2048 | crc 5 | clips 76
+2026-11-24 16:19:29,746 INFO noise_monitor: 15.0 fps | active tracks 4 | events 74 | not counted: too_short 89, stationary 78, no_line_crossing 18 | DB online, 18 queued | 82.1 dBA | mic 16000 Hz | lost 2048 | crc 5 | clips 76
+2026-11-24 16:19:33,084 INFO noise_monitor: Vehicle: car      #647  speed=27 km/h  closest=9.6 m  right_to_left
+2026-11-24 16:19:33,128 INFO noise_monitor.audio: Audio clip saved: car_20261124T211927_904860ca.wav
+2026-11-24 16:19:35,285 INFO noise_monitor: Vehicle: car      #648  speed=14 km/h  closest=10.1 m  right_to_left
+2026-11-24 16:19:35,324 WARNING noise_monitor.audio: 1 corrupted audio frame(s) discarded (CRC)
+2026-11-24 16:19:35,332 INFO noise_monitor.audio: Audio clip saved: car_20261124T211929_b6522862.wav
+2026-11-24 16:19:35,346 WARNING noise_monitor.audio: 256 samples (16 ms) lost on the USB link; filled with silence
+2026-11-24 16:19:37,420 INFO noise_monitor: Vehicle: car      #664  speed=47 km/h  closest=9.4 m  right_to_left
+2026-11-24 16:19:37,468 INFO noise_monitor.audio: Audio clip saved: car_20261124T211932_b8bc5c59.wav
+2026-11-24 16:19:39,752 INFO noise_monitor: 15.0 fps | active tracks 5 | events 77 | not counted: too_short 90, stationary 83, no_line_crossing 18 | DB online, 22 queued | 78.0 dBA | mic 16000 Hz | lost 2304 | crc 6 | clips 79
+2026-11-24 16:19:46,423 INFO noise_monitor: Vehicle: car      #674  speed=48 km/h  closest=10.8 m  right_to_left
+2026-11-24 16:19:46,471 INFO noise_monitor.audio: Audio clip saved: car_20261124T211941_126b31ea.wav
+2026-11-24 16:19:49,558 INFO noise_monitor: Vehicle: car      #675  speed=10 km/h  closest=9.3 m  right_to_left
+2026-11-24 16:19:49,618 INFO noise_monitor.audio: Audio clip saved: car_20261124T211944_646e6575.wav
+2026-11-24 16:19:49,756 INFO noise_monitor: 15.0 fps | active tracks 7 | events 79 | not counted: too_short 91, stationary 86, no_line_crossing 20 | DB online, 20 queued | 74.6 dBA | mic 16000 Hz | lost 2304 | crc 6 | clips 80
+2026-11-24 16:19:59,761 INFO noise_monitor: 15.0 fps | active tracks 6 | events 79 | not counted: too_short 92, stationary 90, no_line_crossing 20 | DB online, 14 queued | 75.5 dBA | mic 16000 Hz | lost 2304 | crc 6 | clips 81
+2026-11-24 16:20:00,430 INFO noise_monitor: Vehicle: car      #683  speed=1 km/h  closest=8.8 m  right_to_left
+2026-11-24 16:20:00,492 INFO noise_monitor.audio: Audio clip saved: car_20261124T211954_43730966.wav
+2026-11-24 16:20:09,764 INFO noise_monitor: 15.0 fps | active tracks 5 | events 80 | not counted: too_short 95, stationary 94, no_line_crossing 20 | DB online, 14 queued | 77.2 dBA | mic 15999 Hz | lost 2304 | crc 6 | clips 82
+2026-11-24 16:20:09,967 INFO noise_monitor: Vehicle: car      #709  speed=41 km/h  closest=10.3 m  right_to_left
+2026-11-24 16:20:10,022 INFO noise_monitor.audio: Audio clip saved: car_20261124T212004_d1f1b912.wav
+2026-11-24 16:20:16,506 INFO noise_monitor: Vehicle: car      #710  speed=5 km/h  closest=10.0 m  right_to_left
+2026-11-24 16:20:16,560 INFO noise_monitor.audio: Audio clip saved: car_20261124T212011_8a14a2a4.wav
+2026-11-24 16:20:19,769 INFO noise_monitor: 15.0 fps | active tracks 4 | events 82 | not counted: too_short 96, stationary 98, no_line_crossing 21 | DB online, 14 queued | 73.7 dBA | mic 15999 Hz | lost 2304 | crc 6 | clips 84
+2026-11-24 16:20:29,774 INFO noise_monitor: 15.0 fps | active tracks 3 | events 82 | not counted: too_short 97, stationary 98, no_line_crossing 21 | DB online, 12 queued | 72.7 dBA | mic 15999 Hz | lost 2304 | crc 6 | clips 84
+2026-11-24 16:20:31,146 WARNING noise_monitor.audio: 256 samples (16 ms) lost on the USB link; filled with silence
+2026-11-24 16:20:39,780 INFO noise_monitor: 15.0 fps | active tracks 3 | events 82 | not counted: too_short 97, stationary 99, no_line_crossing 21 | DB online, 24 queued | 74.9 dBA | mic 15999 Hz | lost 2560 | crc 6 | clips 84
+2026-11-24 16:20:49,784 INFO noise_monitor: 15.0 fps | active tracks 10 | events 82 | not counted: too_short 97, stationary 101, no_line_crossing 21 | DB online, 13 queued | 79.2 dBA | mic 15999 Hz | lost 2560 | crc 6 | clips 84
+2026-11-24 16:20:51,521 INFO noise_monitor: Vehicle: car      #736  speed=24 km/h  closest=3.3 m  left_to_right
+2026-11-24 16:20:51,569 INFO noise_monitor.audio: Audio clip saved: car_20261124T212045_82546ea6.wav
+2026-11-24 16:20:57,123 INFO noise_monitor: Vehicle: car      #745  speed=4 km/h  closest=16.7 m  right_to_left
+2026-11-24 16:20:57,191 INFO noise_monitor.audio: Audio clip saved: car_20261124T212051_776ab9d3.wav
+2026-11-24 16:20:59,787 INFO noise_monitor: 15.0 fps | active tracks 5 | events 84 | not counted: too_short 101, stationary 106, no_line_crossing 24 | DB online, 19 queued | 73.0 dBA | mic 15999 Hz | lost 2560 | crc 6 | clips 86
+2026-11-24 16:21:04,395 INFO noise_monitor: Vehicle: car      #754  speed=8 km/h  closest=3.2 m  left_to_right
+2026-11-24 16:21:04,467 INFO noise_monitor.audio: Audio clip saved: car_20261124T212054_c8bfc1a6.wav
+2026-11-24 16:21:07,927 INFO noise_monitor: Vehicle: car      #757  speed=8 km/h  closest=3.0 m  left_to_right
+2026-11-24 16:21:07,980 INFO noise_monitor.audio: Audio clip saved: car_20261124T212100_56324dd6.wav
+2026-11-24 16:21:09,793 INFO noise_monitor: 15.0 fps | active tracks 10 | events 86 | not counted: too_short 109, stationary 113, no_line_crossing 26 | DB online, 8 queued | 82.6 dBA | mic 15999 Hz | lost 2560 | crc 6 | clips 88
+2026-11-24 16:21:10,063 INFO noise_monitor: Vehicle: car      #760  speed=12 km/h  closest=2.6 m  left_to_right
+2026-11-24 16:21:10,116 INFO noise_monitor.audio: Audio clip saved: car_20261124T212103_fc8a3038.wav
+2026-11-24 16:21:14,732 INFO noise_monitor: Vehicle: bus      #815  speed=20 km/h  closest=1.6 m  left_to_right
+2026-11-24 16:21:14,811 INFO noise_monitor.audio: Audio clip saved: bus_20261124T212107_78acf659.wav
+2026-11-24 16:21:19,799 INFO noise_monitor: 15.0 fps | active tracks 4 | events 88 | not counted: too_short 118, stationary 122, no_line_crossing 28 | DB online, 45 queued | 76.8 dBA | mic 15999 Hz | lost 2560 | crc 6 | clips 90
+2026-11-24 16:21:29,803 INFO noise_monitor: 15.0 fps | active tracks 7 | events 88 | not counted: too_short 119, stationary 123, no_line_crossing 31 | DB online, 21 queued | 78.0 dBA | mic 15999 Hz | lost 2560 | crc 6 | clips 90
+2026-11-24 16:21:35,345 INFO noise_monitor: Vehicle: car      #829  speed=2 km/h  closest=9.8 m  left_to_right
+2026-11-24 16:21:35,415 INFO noise_monitor.audio: Audio clip saved: car_20261124T212115_6fa2af2c.wav
+2026-11-24 16:21:35,607 INFO noise_monitor: Vehicle: car      #868  speed=? km/h  closest=? m  right_to_left
+2026-11-24 16:21:35,663 INFO noise_monitor.audio: Audio clip saved: car_20261124T212126_a7e43c4e.wav
+2026-11-24 16:21:39,808 INFO noise_monitor: 15.0 fps | active tracks 5 | events 90 | not counted: too_short 122, stationary 131, no_line_crossing 31 | DB online, 22 queued | 73.2 dBA | mic 15999 Hz | lost 2560 | crc 6 | clips 92
+2026-11-24 16:21:43,344 INFO noise_monitor: Vehicle: car      #879  speed=18 km/h  closest=14.9 m  right_to_left
+2026-11-24 16:21:43,402 INFO noise_monitor.audio: Audio clip saved: car_20261124T212132_69e70c50.wav
+2026-11-24 16:21:43,944 INFO noise_monitor: Vehicle: car      #882  speed=22 km/h  closest=14.1 m  right_to_left
+2026-11-24 16:21:43,986 INFO noise_monitor.audio: Audio clip saved: car_20261124T212134_4d9ec33f.wav
+2026-11-24 16:21:49,813 INFO noise_monitor: 15.0 fps | active tracks 3 | events 92 | not counted: too_short 123, stationary 132, no_line_crossing 31 | DB online, 35 queued | 76.7 dBA | mic 15999 Hz | lost 2560 | crc 6 | clips 94
+2026-11-24 16:21:56,352 INFO noise_monitor: Vehicle: car      #891  speed=19 km/h  closest=14.4 m  right_to_left
+2026-11-24 16:21:56,415 INFO noise_monitor.audio: Audio clip saved: car_20261124T212138_4a360269.wav
+2026-11-24 16:21:57,752 INFO noise_monitor: Vehicle: car      #900  speed=11 km/h  closest=9.9 m  right_to_left
+2026-11-24 16:21:57,801 INFO noise_monitor.audio: Audio clip saved: car_20261124T212151_5f35e891.wav
+2026-11-24 16:21:59,222 INFO noise_monitor.recorder: Recording video segment data/video/seg_20261124T212159Z.mp4
+2026-11-24 16:21:59,819 INFO noise_monitor: 15.0 fps | active tracks 6 | events 94 | not counted: too_short 123, stationary 132, no_line_crossing 31 | DB online, 22 queued | 77.1 dBA | mic 15999 Hz | lost 2560 | crc 6 | clips 96
+2026-11-24 16:22:01,437 WARNING noise_monitor.audio: 256 samples (16 ms) lost on the USB link; filled with silence
+2026-11-24 16:22:05,156 INFO noise_monitor: Vehicle: car      #909  speed=38 km/h  closest=3.3 m  left_to_right
+2026-11-24 16:22:05,225 INFO noise_monitor.audio: Audio clip saved: car_20261124T212159_6aa1983f.wav
+2026-11-24 16:22:09,824 INFO noise_monitor: 15.0 fps | active tracks 6 | events 95 | not counted: too_short 123, stationary 132, no_line_crossing 31 | DB online, 9 queued | 75.9 dBA | mic 15999 Hz | lost 2816 | crc 6 | clips 97
+2026-11-24 16:22:19,828 INFO noise_monitor: 15.0 fps | active tracks 6 | events 95 | not counted: too_short 123, stationary 132, no_line_crossing 31 | DB online, 13 queued | 75.7 dBA | mic 15999 Hz | lost 2816 | crc 6 | clips 97
+2026-11-24 16:22:29,833 INFO noise_monitor: 15.0 fps | active tracks 6 | events 95 | not counted: too_short 123, stationary 132, no_line_crossing 31 | DB online, 19 queued | 75.6 dBA | mic 15999 Hz | lost 2816 | crc 6 | clips 97
+2026-11-24 16:22:35,308 WARNING noise_monitor.audio: 1 corrupted audio frame(s) discarded (CRC)
+2026-11-24 16:22:35,338 WARNING noise_monitor.audio: 256 samples (16 ms) lost on the USB link; filled with silence
+2026-11-24 16:22:39,837 INFO noise_monitor: 15.0 fps | active tracks 5 | events 95 | not counted: too_short 124, stationary 135, no_line_crossing 31 | DB online, 7 queued | 77.0 dBA | mic 15999 Hz | lost 3072 | crc 7 | clips 97
+2026-11-24 16:22:46,643 INFO noise_monitor: Vehicle: car      #896  speed=17 km/h  closest=14.2 m  right_to_left
+2026-11-24 16:22:46,709 INFO noise_monitor.audio: Audio clip saved: car_20261124T212236_deaac826.wav
+2026-11-24 16:22:48,314 INFO noise_monitor: Vehicle: car      #899  speed=0 km/h  closest=13.4 m  right_to_left
+2026-11-24 16:22:48,372 INFO noise_monitor.audio: Audio clip saved: car_20261124T212239_0baa2f8e.wav
+2026-11-24 16:22:49,847 INFO noise_monitor: Vehicle: car      #904  speed=0 km/h  closest=14.9 m  right_to_left
+2026-11-24 16:22:49,848 INFO noise_monitor: 15.0 fps | active tracks 7 | events 98 | not counted: too_short 125, stationary 136, no_line_crossing 32 | DB online, 17 queued | 88.8 dBA | mic 15999 Hz | lost 3072 | crc 7 | clips 99
+2026-11-24 16:22:49,911 INFO noise_monitor.audio: Audio clip saved: car_20261124T212242_04b8a88b.wav
+2026-11-24 16:22:51,244 INFO noise_monitor: Vehicle: car      #927  speed=39 km/h  closest=9.5 m  right_to_left
+2026-11-24 16:22:51,297 INFO noise_monitor.audio: Audio clip saved: car_20261124T212243_7a3978c0.wav
+2026-11-24 16:22:51,709 INFO noise_monitor: Vehicle: car      #933  speed=41 km/h  closest=9.2 m  right_to_left
+2026-11-24 16:22:51,770 INFO noise_monitor.audio: Audio clip saved: car_20261124T212246_24b5e0b2.wav
+2026-11-24 16:22:52,703 INFO noise_monitor: Vehicle: truck    #925  speed=9 km/h  closest=15.1 m  right_to_left
+2026-11-24 16:22:52,746 INFO noise_monitor.audio: Audio clip saved: truck_20261124T212246_a448a846.wav
+2026-11-24 16:22:54,647 INFO noise_monitor: Vehicle: car      #936  speed=18 km/h  closest=15.0 m  right_to_left
+2026-11-24 16:22:54,694 INFO noise_monitor.audio: Audio clip saved: car_20261124T212248_7651d22a.wav
+2026-11-24 16:22:55,113 INFO noise_monitor: Vehicle: truck    #950  speed=55 km/h  closest=9.4 m  right_to_left
+2026-11-24 16:22:55,166 INFO noise_monitor.audio: Audio clip saved: truck_20261124T212249_030e3401.wav
+2026-11-24 16:22:55,348 WARNING noise_monitor.audio: 256 samples (16 ms) lost on the USB link; filled with silence
+2026-11-24 16:22:56,647 INFO noise_monitor: Vehicle: car      #953  speed=63 km/h  closest=9.6 m  right_to_left
+2026-11-24 16:22:56,698 INFO noise_monitor.audio: Audio clip saved: car_20261124T212251_df424f9f.wav
+2026-11-24 16:22:59,914 INFO noise_monitor: 15.0 fps | active tracks 5 | events 104 | not counted: too_short 130, stationary 139, no_line_crossing 33 | DB online, 17 queued | 80.4 dBA | mic 15999 Hz | lost 3328 | crc 7 | clips 106
+2026-11-24 16:23:03,117 INFO noise_monitor: Vehicle: bus      #969  speed=19 km/h  closest=15.3 m  right_to_left
+2026-11-24 16:23:03,176 INFO noise_monitor.audio: Audio clip saved: bus_20261124T212254_d7556413.wav
+2026-11-24 16:23:03,508 INFO noise_monitor: Vehicle: car      #978  speed=20 km/h  closest=10.5 m  right_to_left
+2026-11-24 16:23:03,564 INFO noise_monitor.audio: Audio clip saved: car_20261124T212257_8263f36a.wav
+2026-11-24 16:23:09,920 INFO noise_monitor: 15.0 fps | active tracks 4 | events 106 | not counted: too_short 133, stationary 142, no_line_crossing 33 | DB online, 16 queued | 78.4 dBA | mic 15999 Hz | lost 3328 | crc 7 | clips 108
+2026-11-24 16:23:10,120 INFO noise_monitor: Vehicle: car      #989  speed=31 km/h  closest=14.3 m  right_to_left
+2026-11-24 16:23:10,166 INFO noise_monitor.audio: Audio clip saved: car_20261124T212303_9202fbf7.wav
+2026-11-24 16:23:13,122 INFO noise_monitor: Vehicle: car      #991  speed=27 km/h  closest=14.1 m  right_to_left
+2026-11-24 16:23:13,186 INFO noise_monitor.audio: Audio clip saved: car_20261124T212307_6ee29f0c.wav
+2026-11-24 16:23:14,055 INFO noise_monitor: Vehicle: car      #993  speed=33 km/h  closest=12.9 m  right_to_left
+2026-11-24 16:23:14,098 INFO noise_monitor.audio: Audio clip saved: car_20261124T212308_81c58240.wav
+2026-11-24 16:23:16,256 INFO noise_monitor: Vehicle: car      #996  speed=36 km/h  closest=17.1 m  right_to_left
+2026-11-24 16:23:16,299 INFO noise_monitor.audio: Audio clip saved: car_20261124T212310_c8e22ca4.wav
+2026-11-24 16:23:19,981 INFO noise_monitor: 15.0 fps | active tracks 2 | events 110 | not counted: too_short 134, stationary 143, no_line_crossing 34 | DB online, 21 queued | 76.1 dBA | mic 15999 Hz | lost 3328 | crc 7 | clips 112
+2026-11-24 16:23:21,193 INFO noise_monitor: Vehicle: car      #1001 speed=31 km/h  closest=13.3 m  right_to_left
+2026-11-24 16:23:21,274 INFO noise_monitor.audio: Audio clip saved: car_20261124T212314_be78a29b.wav
+2026-11-24 16:23:27,996 INFO noise_monitor: Vehicle: car      #1010 speed=34 km/h  closest=12.5 m  right_to_left
+2026-11-24 16:23:28,062 INFO noise_monitor.audio: Audio clip saved: car_20261124T212322_87e4c435.wav
+2026-11-24 16:23:29,995 INFO noise_monitor: 15.0 fps | active tracks 4 | events 112 | not counted: too_short 134, stationary 144, no_line_crossing 35 | DB online, 12 queued | 74.5 dBA | mic 15999 Hz | lost 3328 | crc 7 | clips 114
+2026-11-24 16:23:32,865 INFO noise_monitor: Vehicle: car      #1013 speed=21 km/h  closest=14.3 m  right_to_left
+2026-11-24 16:23:32,932 INFO noise_monitor.audio: Audio clip saved: car_20261124T212326_1fbb333b.wav
+2026-11-24 16:23:35,665 INFO noise_monitor: Vehicle: car      #1021 speed=18 km/h  closest=14.2 m  right_to_left
+2026-11-24 16:23:35,700 INFO noise_monitor.audio: Audio clip saved: car_20261124T212330_68ee2175.wav
+2026-11-24 16:23:40,000 INFO noise_monitor: 15.0 fps | active tracks 7 | events 114 | not counted: too_short 137, stationary 145, no_line_crossing 35 | DB online, 15 queued | 71.8 dBA | mic 15999 Hz | lost 3328 | crc 7 | clips 116
+2026-11-24 16:23:50,006 INFO noise_monitor: 15.0 fps | active tracks 8 | events 114 | not counted: too_short 141, stationary 147, no_line_crossing 37 | DB online, 9 queued | 79.0 dBA | mic 15999 Hz | lost 3328 | crc 7 | clips 116
+2026-11-24 16:23:51,875 INFO noise_monitor: Vehicle: car      #987  speed=3 km/h  closest=13.7 m  left_to_right
+2026-11-24 16:23:51,925 INFO noise_monitor.audio: Audio clip saved: car_20261124T212336_fa4aa580.wav
+2026-11-24 16:23:55,476 INFO noise_monitor: Vehicle: car      #1062 speed=17 km/h  closest=9.5 m  right_to_left
+2026-11-24 16:23:55,540 INFO noise_monitor.audio: Audio clip saved: car_20261124T212347_dffa9723.wav
+2026-11-24 16:24:00,011 INFO noise_monitor: 15.0 fps | active tracks 4 | events 116 | not counted: too_short 142, stationary 148, no_line_crossing 37 | DB online, 7 queued | 71.3 dBA | mic 15999 Hz | lost 3328 | crc 7 | clips 118
+2026-11-24 16:24:10,016 INFO noise_monitor: 15.0 fps | active tracks 6 | events 116 | not counted: too_short 142, stationary 148, no_line_crossing 37 | DB online, 10 queued | 76.7 dBA | mic 15999 Hz | lost 3328 | crc 7 | clips 118
+2026-11-24 16:24:13,552 INFO noise_monitor: Vehicle: car      #1077 speed=24 km/h  closest=3.5 m  left_to_right
+2026-11-24 16:24:13,605 INFO noise_monitor.audio: Audio clip saved: car_20261124T212407_4cb23d3f.wav
+2026-11-24 16:24:20,020 INFO noise_monitor: 15.0 fps | active tracks 4 | events 117 | not counted: too_short 143, stationary 152, no_line_crossing 37 | DB online, 16 queued | 71.3 dBA | mic 15999 Hz | lost 3328 | crc 7 | clips 119
+2026-11-24 16:24:30,026 INFO noise_monitor: 15.0 fps | active tracks 5 | events 117 | not counted: too_short 143, stationary 152, no_line_crossing 37 | DB online, 22 queued | 71.7 dBA | mic 15999 Hz | lost 3328 | crc 7 | clips 119
+2026-11-24 16:24:37,369 WARNING noise_monitor.audio: 256 samples (16 ms) lost on the USB link; filled with silence
+2026-11-24 16:24:40,031 INFO noise_monitor: 15.0 fps | active tracks 8 | events 117 | not counted: too_short 144, stationary 152, no_line_crossing 37 | DB online, 5 queued | 69.1 dBA | mic 15999 Hz | lost 3584 | crc 7 | clips 119
+2026-11-24 16:24:49,385 WARNING noise_monitor.audio: 256 samples (16 ms) lost on the USB link; filled with silence
+2026-11-24 16:24:50,034 INFO noise_monitor: 15.0 fps | active tracks 4 | events 117 | not counted: too_short 147, stationary 158, no_line_crossing 37 | DB online, 7 queued | 78.9 dBA | mic 15999 Hz | lost 3584 | crc 7 | clips 119
+2026-11-24 16:24:53,641 INFO noise_monitor: Vehicle: car      #1047 speed=0 km/h  closest=9.8 m  left_to_right
+2026-11-24 16:24:53,702 INFO noise_monitor.audio: Audio clip saved: car_20261124T212444_8a5b880c.wav
+2026-11-24 16:24:55,639 INFO noise_monitor: Vehicle: car      #1086 speed=? km/h  closest=? m  right_to_left
+2026-11-24 16:24:55,680 INFO noise_monitor.audio: Audio clip saved: car_20261124T212441_25b1e594.wav
+2026-11-24 16:24:56,506 INFO noise_monitor: Vehicle: car      #1138 speed=15 km/h  closest=14.5 m  right_to_left
+2026-11-24 16:24:56,565 INFO noise_monitor.audio: Audio clip saved: car_20261124T212449_a13e7129.wav
+2026-11-24 16:24:57,240 INFO noise_monitor: Vehicle: car      #1141 speed=20 km/h  closest=15.5 m  right_to_left
+2026-11-24 16:24:57,288 INFO noise_monitor.audio: Audio clip saved: car_20261124T212451_1b2a355e.wav
+2026-11-24 16:25:00,040 INFO noise_monitor: 15.0 fps | active tracks 6 | events 121 | not counted: too_short 148, stationary 162, no_line_crossing 40 | DB online, 7 queued | 74.4 dBA | mic 15999 Hz | lost 3840 | crc 7 | clips 123
+2026-11-24 16:25:01,709 INFO noise_monitor: Vehicle: car      #1147 speed=34 km/h  closest=9.4 m  right_to_left
+2026-11-24 16:25:01,775 INFO noise_monitor.audio: Audio clip saved: car_20261124T212453_31e09183.wav
+2026-11-24 16:25:04,113 INFO noise_monitor: Vehicle: car      #1088 speed=0 km/h  closest=14.6 m  right_to_left
+2026-11-24 16:25:04,164 INFO noise_monitor.audio: Audio clip saved: car_20261124T212446_85640745.wav
+2026-11-24 16:25:09,043 INFO noise_monitor: Vehicle: car      #1150 speed=12 km/h  closest=15.9 m  right_to_left
+2026-11-24 16:25:09,107 INFO noise_monitor.audio: Audio clip saved: car_20261124T212458_8ac50b73.wav
+2026-11-24 16:25:10,044 INFO noise_monitor: 15.0 fps | active tracks 6 | events 124 | not counted: too_short 149, stationary 166, no_line_crossing 41 | DB online, 11 queued | 92.9 dBA | mic 15999 Hz | lost 3840 | crc 7 | clips 126
+2026-11-24 16:25:11,781 INFO noise_monitor: Vehicle: bus      #1168 speed=22 km/h  closest=2.8 m  left_to_right
+2026-11-24 16:25:11,841 INFO noise_monitor.audio: Audio clip saved: bus_20261124T212504_c0c2d384.wav
+2026-11-24 16:25:13,114 INFO noise_monitor: Vehicle: car      #1170 speed=7 km/h  closest=14.5 m  right_to_left
+2026-11-24 16:25:13,164 INFO noise_monitor.audio: Audio clip saved: car_20261124T212507_f0c27384.wav
+2026-11-24 16:25:17,516 INFO noise_monitor: Vehicle: bus      #1213 speed=44 km/h  closest=3.9 m  left_to_right
+2026-11-24 16:25:17,567 INFO noise_monitor.audio: Audio clip saved: bus_20261124T212512_be9ffdac.wav
+2026-11-24 16:25:17,984 INFO noise_monitor: Vehicle: truck    #1206 speed=40 km/h  closest=3.6 m  left_to_right
+2026-11-24 16:25:18,038 INFO noise_monitor.audio: Audio clip saved: truck_20261124T212512_04f728c9.wav
+2026-11-24 16:25:20,050 INFO noise_monitor: 15.0 fps | active tracks 8 | events 128 | not counted: too_short 152, stationary 170, no_line_crossing 42 | DB online, 11 queued | 74.7 dBA | mic 15999 Hz | lost 3840 | crc 7 | clips 130
+2026-11-24 16:25:30,055 INFO noise_monitor: 15.0 fps | active tracks 5 | events 128 | not counted: too_short 155, stationary 174, no_line_crossing 42 | DB online, 7 queued | 73.1 dBA | mic 15999 Hz | lost 3840 | crc 7 | clips 130
+2026-11-24 16:25:35,992 INFO noise_monitor: Vehicle: car      #1188 speed=? km/h  closest=? m  right_to_left
+2026-11-24 16:25:36,057 INFO noise_monitor.audio: Audio clip saved: car_20261124T212520_b7cfbaa5.wav
+2026-11-24 16:25:36,927 INFO noise_monitor: Vehicle: car      #1205 speed=3 km/h  closest=18.3 m  right_to_left
+2026-11-24 16:25:36,972 INFO noise_monitor.audio: Audio clip saved: car_20261124T212528_5a70f6b5.wav
+2026-11-24 16:25:38,659 INFO noise_monitor: Vehicle: car      #1239 speed=20 km/h  closest=3.0 m  left_to_right
+2026-11-24 16:25:38,726 INFO noise_monitor.audio: Audio clip saved: car_20261124T212531_396568d7.wav
+2026-11-24 16:25:40,058 INFO noise_monitor: 15.0 fps | active tracks 8 | events 131 | not counted: too_short 156, stationary 179, no_line_crossing 43 | DB online, 27 queued | 70.5 dBA | mic 15999 Hz | lost 3840 | crc 7 | clips 133
+2026-11-24 16:25:41,126 INFO noise_monitor: Vehicle: car      #1244 speed=18 km/h  closest=8.9 m  right_to_left
+2026-11-24 16:25:41,192 INFO noise_monitor.audio: Audio clip saved: car_20261124T212531_b4284098.wav
+2026-11-24 16:25:50,062 INFO noise_monitor: 15.0 fps | active tracks 1 | events 132 | not counted: too_short 158, stationary 185, no_line_crossing 44 | DB online, 9 queued | 84.8 dBA | mic 15999 Hz | lost 3840 | crc 7 | clips 134
+2026-11-24 16:25:51,526 WARNING noise_monitor.audio: 256 samples (16 ms) lost on the USB link; filled with silence
+2026-11-24 16:26:00,065 INFO noise_monitor: 15.0 fps | active tracks 1 | events 132 | not counted: too_short 158, stationary 185, no_line_crossing 44 | DB online, 6 queued | 93.9 dBA | mic 15999 Hz | lost 4096 | crc 7 | clips 134
+2026-11-24 16:26:03,373 WARNING noise_monitor.audio: 256 samples (16 ms) lost on the USB link; filled with silence
+2026-11-24 16:26:03,374 WARNING noise_monitor.audio: 1 corrupted audio frame(s) discarded (CRC)
+2026-11-24 16:26:06,071 INFO noise_monitor: Vehicle: bus      #1266 speed=1 km/h  closest=2.8 m  left_to_right
+2026-11-24 16:26:06,113 INFO noise_monitor.audio: Audio clip saved: bus_20261124T212542_29a2c08f.wav
+2026-11-24 16:26:10,070 INFO noise_monitor: 15.0 fps | active tracks 10 | events 133 | not counted: too_short 163, stationary 187, no_line_crossing 44 | DB online, 10 queued | 76.7 dBA | mic 15999 Hz | lost 4352 | crc 8 | clips 135
+2026-11-24 16:26:10,671 INFO noise_monitor: Vehicle: car      #1286 speed=38 km/h  closest=9.2 m  right_to_left
+2026-11-24 16:26:10,747 INFO noise_monitor.audio: Audio clip saved: car_20261124T212604_6e8865ea.wav
+2026-11-24 16:26:18,408 INFO noise_monitor: Vehicle: car      #1314 speed=25 km/h  closest=3.4 m  left_to_right
+2026-11-24 16:26:18,452 INFO noise_monitor.audio: Audio clip saved: car_20261124T212612_ff2246e4.wav
+2026-11-24 16:26:20,074 INFO noise_monitor: 15.0 fps | active tracks 7 | events 135 | not counted: too_short 164, stationary 192, no_line_crossing 44 | DB online, 25 queued | 79.8 dBA | mic 15999 Hz | lost 4352 | crc 8 | clips 137
+2026-11-24 16:26:26,895 WARNING noise_monitor.audio: 256 samples (16 ms) lost on the USB link; filled with silence
+2026-11-24 16:26:26,897 WARNING noise_monitor.audio: 1 corrupted audio frame(s) discarded (CRC)
+2026-11-24 16:26:27,077 INFO noise_monitor: Vehicle: car      #1306 speed=6 km/h  closest=8.5 m  right_to_left
+2026-11-24 16:26:27,126 INFO noise_monitor.audio: Audio clip saved: car_20261124T212620_c0065490.wav
+2026-11-24 16:26:30,078 INFO noise_monitor: 15.0 fps | active tracks 12 | events 136 | not counted: too_short 165, stationary 198, no_line_crossing 45 | DB online, 21 queued | 79.2 dBA | mic 16000 Hz | lost 4608 | crc 9 | clips 138
+2026-11-24 16:26:30,413 INFO noise_monitor: Vehicle: car      #1332 speed=21 km/h  closest=11.2 m  right_to_left
+2026-11-24 16:26:30,459 INFO noise_monitor.audio: Audio clip saved: car_20261124T212624_381003a3.wav
+2026-11-24 16:26:37,683 INFO noise_monitor: Vehicle: car      #1349 speed=34 km/h  closest=9.1 m  right_to_left
+2026-11-24 16:26:37,726 INFO noise_monitor.audio: Audio clip saved: car_20261124T212628_f9ced9cf.wav
+2026-11-24 16:26:38,884 INFO noise_monitor: Vehicle: car      #1356 speed=29 km/h  closest=8.9 m  right_to_left
+2026-11-24 16:26:38,947 INFO noise_monitor.audio: Audio clip saved: car_20261124T212632_16cfbd25.wav
+2026-11-24 16:26:40,082 INFO noise_monitor: 15.0 fps | active tracks 7 | events 139 | not counted: too_short 168, stationary 209, no_line_crossing 45 | DB online, 24 queued | 76.6 dBA | mic 16000 Hz | lost 4608 | crc 9 | clips 141
+2026-11-24 16:26:50,086 INFO noise_monitor: 15.0 fps | active tracks 8 | events 139 | not counted: too_short 170, stationary 210, no_line_crossing 45 | DB online, 20 queued | 76.2 dBA | mic 16000 Hz | lost 4608 | crc 9 | clips 141
+2026-11-24 16:26:55,356 INFO noise_monitor: Vehicle: car      #1388 speed=30 km/h  closest=9.8 m  right_to_left
+2026-11-24 16:26:55,402 INFO noise_monitor.audio: Audio clip saved: car_20261124T212648_a8557ca2.wav
+2026-11-24 16:26:59,227 INFO noise_monitor.recorder: Recording video segment data/video/seg_20261124T212659Z.mp4
+2026-11-24 16:27:00,090 INFO noise_monitor: 15.0 fps | active tracks 8 | events 140 | not counted: too_short 174, stationary 214, no_line_crossing 46 | DB online, 22 queued | 73.2 dBA | mic 16000 Hz | lost 4608 | crc 9 | clips 142
+2026-11-24 16:27:04,959 INFO noise_monitor: Vehicle: car      #1406 speed=34 km/h  closest=3.1 m  left_to_right
+2026-11-24 16:27:05,026 INFO noise_monitor.audio: Audio clip saved: car_20261124T212659_df0cec0e.wav
+2026-11-24 16:27:07,292 INFO noise_monitor: Vehicle: car      #1414 speed=35 km/h  closest=3.2 m  left_to_right
+2026-11-24 16:27:07,355 INFO noise_monitor.audio: Audio clip saved: car_20261124T212701_2d3609d7.wav
+2026-11-24 16:27:10,094 INFO noise_monitor: 15.0 fps | active tracks 9 | events 142 | not counted: too_short 175, stationary 222, no_line_crossing 46 | DB online, 21 queued | 73.5 dBA | mic 16000 Hz | lost 4608 | crc 9 | clips 144
+2026-11-24 16:27:10,897 INFO noise_monitor: Vehicle: car      #1422 speed=16 km/h  closest=3.0 m  left_to_right
+2026-11-24 16:27:10,968 INFO noise_monitor.audio: Audio clip saved: car_20261124T212702_1c8fc582.wav
+2026-11-24 16:27:11,229 INFO noise_monitor: Vehicle: car      #1421 speed=12 km/h  closest=12.8 m  right_to_left
+2026-11-24 16:27:11,282 INFO noise_monitor.audio: Audio clip saved: car_20261124T212703_1249e8c9.wav
+2026-11-24 16:27:12,628 INFO noise_monitor: Vehicle: car      #1437 speed=? km/h  closest=? m  right_to_left
+2026-11-24 16:27:12,696 INFO noise_monitor.audio: Audio clip saved: car_20261124T212705_75d49bea.wav
+2026-11-24 16:27:20,097 INFO noise_monitor: 15.0 fps | active tracks 1 | events 145 | not counted: too_short 179, stationary 226, no_line_crossing 49 | DB online, 20 queued | 69.9 dBA | mic 16000 Hz | lost 4608 | crc 9 | clips 147
+2026-11-24 16:27:30,100 INFO noise_monitor: 15.0 fps | active tracks 2 | events 145 | not counted: too_short 180, stationary 226, no_line_crossing 49 | DB online, 21 queued | 69.6 dBA | mic 16000 Hz | lost 4608 | crc 9 | clips 147
+2026-11-24 16:27:40,104 INFO noise_monitor: 15.0 fps | active tracks 3 | events 145 | not counted: too_short 181, stationary 226, no_line_crossing 49 | DB online, 39 queued | 69.4 dBA | mic 16000 Hz | lost 4608 | crc 9 | clips 147
+2026-11-24 16:27:43,161 WARNING noise_monitor.audio: 256 samples (16 ms) lost on the USB link; filled with silence
+2026-11-24 16:27:43,162 WARNING noise_monitor.audio: 1 corrupted audio frame(s) discarded (CRC)
+2026-11-24 16:27:47,777 INFO noise_monitor: Vehicle: car      #1426 speed=1 km/h  closest=3.2 m  left_to_right
+2026-11-24 16:27:47,814 INFO noise_monitor.audio: Audio clip saved: car_20261124T212740_d086403b.wav
+2026-11-24 16:27:50,110 INFO noise_monitor: 15.0 fps | active tracks 6 | events 146 | not counted: too_short 182, stationary 229, no_line_crossing 50 | DB online, 25 queued | 80.2 dBA | mic 16000 Hz | lost 4864 | crc 10 | clips 148
+2026-11-24 16:27:51,045 INFO noise_monitor: Vehicle: car      #1461 speed=2 km/h  closest=3.2 m  left_to_right
+2026-11-24 16:27:51,093 INFO noise_monitor.audio: Audio clip saved: car_20261124T212744_4d842e6b.wav
+2026-11-24 16:27:54,445 INFO noise_monitor: Vehicle: car      #1476 speed=23 km/h  closest=3.6 m  left_to_right
+2026-11-24 16:27:54,485 INFO noise_monitor.audio: Audio clip saved: car_20261124T212748_8e3140fe.wav
+2026-11-24 16:27:55,779 INFO noise_monitor: Vehicle: car      #1487 speed=26 km/h  closest=14.3 m  right_to_left
+2026-11-24 16:27:55,843 INFO noise_monitor.audio: Audio clip saved: car_20261124T212748_9391943e.wav
+2026-11-24 16:27:58,913 INFO noise_monitor: Vehicle: bus      #1488 speed=20 km/h  closest=2.8 m  left_to_right
+2026-11-24 16:27:58,985 INFO noise_monitor.audio: Audio clip saved: bus_20261124T212752_eb889437.wav
+2026-11-24 16:28:00,113 INFO noise_monitor: 15.0 fps | active tracks 6 | events 150 | not counted: too_short 184, stationary 234, no_line_crossing 51 | DB online, 27 queued | 83.9 dBA | mic 16000 Hz | lost 4864 | crc 10 | clips 152
+2026-11-24 16:28:01,782 INFO noise_monitor: Vehicle: car      #1499 speed=28 km/h  closest=3.2 m  left_to_right
+2026-11-24 16:28:01,855 INFO noise_monitor.audio: Audio clip saved: car_20261124T212755_98430881.wav
+2026-11-24 16:28:03,983 INFO noise_monitor: Vehicle: car      #1503 speed=? km/h  closest=20.1 m  right_to_left
+2026-11-24 16:28:04,051 INFO noise_monitor.audio: Audio clip saved: car_20261124T212755_511995df.wav
+2026-11-24 16:28:10,117 INFO noise_monitor: 15.0 fps | active tracks 4 | events 152 | not counted: too_short 185, stationary 236, no_line_crossing 52 | DB online, 8 queued | 77.9 dBA | mic 16000 Hz | lost 4864 | crc 10 | clips 154
+2026-11-24 16:28:12,987 INFO noise_monitor: Vehicle: car      #1510 speed=19 km/h  closest=14.0 m  right_to_left
+2026-11-24 16:28:13,036 INFO noise_monitor.audio: Audio clip saved: car_20261124T212801_0284e9a2.wav
+2026-11-24 16:28:15,255 INFO noise_monitor: Vehicle: car      #1508 speed=18 km/h  closest=18.5 m  right_to_left
+2026-11-24 16:28:15,309 INFO noise_monitor.audio: Audio clip saved: car_20261124T212758_61124cd0.wav
+2026-11-24 16:28:17,056 INFO noise_monitor: Vehicle: car      #1523 speed=20 km/h  closest=13.8 m  right_to_left
+2026-11-24 16:28:17,124 INFO noise_monitor.audio: Audio clip saved: car_20261124T212811_a0d13d78.wav
+2026-11-24 16:28:18,926 INFO noise_monitor: Vehicle: car      #1521 speed=17 km/h  closest=13.9 m  right_to_left
+2026-11-24 16:28:18,984 INFO noise_monitor.audio: Audio clip saved: car_20261124T212810_78d3d3b9.wav
+2026-11-24 16:28:20,123 INFO noise_monitor: 15.0 fps | active tracks 5 | events 156 | not counted: too_short 186, stationary 236, no_line_crossing 53 | DB online, 14 queued | 81.8 dBA | mic 16000 Hz | lost 4864 | crc 10 | clips 158
+2026-11-24 16:28:20,790 INFO noise_monitor: Vehicle: car      #1513 speed=16 km/h  closest=13.7 m  right_to_left
+2026-11-24 16:28:20,841 INFO noise_monitor.audio: Audio clip saved: car_20261124T212804_a6fac8fd.wav
+2026-11-24 16:28:26,661 INFO noise_monitor: Vehicle: car      #1540 speed=10 km/h  closest=10.5 m  right_to_left
+2026-11-24 16:28:26,719 INFO noise_monitor.audio: Audio clip saved: car_20261124T212820_ad26910d.wav
+2026-11-24 16:28:26,727 INFO noise_monitor: Vehicle: car      #1530 speed=10 km/h  closest=17.4 m  right_to_left
+2026-11-24 16:28:26,793 INFO noise_monitor.audio: Audio clip saved: car_20261124T212815_20c0d1b0.wav
+2026-11-24 16:28:28,662 INFO noise_monitor: Vehicle: car      #1537 speed=8 km/h  closest=13.6 m  right_to_left
+2026-11-24 16:28:28,741 INFO noise_monitor.audio: Audio clip saved: car_20261124T212823_d4453f4f.wav
+2026-11-24 16:28:30,127 INFO noise_monitor: 15.0 fps | active tracks 9 | events 160 | not counted: too_short 187, stationary 243, no_line_crossing 54 | DB online, 13 queued | 78.3 dBA | mic 16000 Hz | lost 4864 | crc 10 | clips 162
+2026-11-24 16:28:37,998 INFO noise_monitor: Vehicle: car      #1577 speed=38 km/h  closest=10.2 m  right_to_left
+2026-11-24 16:28:38,079 INFO noise_monitor.audio: Audio clip saved: car_20261124T212831_890de38f.wav
+2026-11-24 16:28:40,131 INFO noise_monitor: 15.0 fps | active tracks 13 | events 161 | not counted: too_short 190, stationary 254, no_line_crossing 57 | DB online, 34 queued | 76.6 dBA | mic 16000 Hz | lost 4864 | crc 10 | clips 163
+2026-11-24 16:28:41,799 INFO noise_monitor: Vehicle: car      #1554 speed=3 km/h  closest=12.5 m  right_to_left
+2026-11-24 16:28:41,841 INFO noise_monitor.audio: Audio clip saved: car_20261124T212834_fe4673ff.wav
+2026-11-24 16:28:43,200 INFO noise_monitor: Vehicle: car      #1595 speed=29 km/h  closest=9.8 m  right_to_left
+2026-11-24 16:28:43,261 INFO noise_monitor.audio: Audio clip saved: car_20261124T212836_9f1da684.wav
+2026-11-24 16:28:48,536 INFO noise_monitor: Vehicle: car      #1612 speed=24 km/h  closest=9.3 m  right_to_left
+2026-11-24 16:28:48,614 INFO noise_monitor.audio: Audio clip saved: car_20261124T212842_7f241cfb.wav
+2026-11-24 16:28:50,134 INFO noise_monitor: 15.0 fps | active tracks 9 | events 164 | not counted: too_short 193, stationary 262, no_line_crossing 57 | DB online, 29 queued | 66.5 dBA | mic 16000 Hz | lost 4864 | crc 10 | clips 166
+2026-11-24 16:28:52,269 INFO noise_monitor: Vehicle: car      #1596 speed=? km/h  closest=16.4 m  right_to_left
+2026-11-24 16:28:52,321 INFO noise_monitor.audio: Audio clip saved: car_20261124T212836_5858ef85.wav
+2026-11-24 16:29:00,143 INFO noise_monitor: 15.0 fps | active tracks 8 | events 165 | not counted: too_short 196, stationary 266, no_line_crossing 57 | DB online, 22 queued | 72.9 dBA | mic 16000 Hz | lost 4864 | crc 10 | clips 167
+2026-11-24 16:29:10,210 INFO noise_monitor: 15.0 fps | active tracks 5 | events 165 | not counted: too_short 198, stationary 270, no_line_crossing 57 | DB online, 20 queued | 75.6 dBA | mic 16000 Hz | lost 4864 | crc 10 | clips 167
+2026-11-24 16:29:12,145 INFO noise_monitor: Vehicle: car      #1618 speed=? km/h  closest=? m  right_to_left
+2026-11-24 16:29:12,199 INFO noise_monitor.audio: Audio clip saved: car_20261124T212903_29f7e9e6.wav
+2026-11-24 16:29:15,279 INFO noise_monitor: Vehicle: car      #1655 speed=21 km/h  closest=3.3 m  left_to_right
+2026-11-24 16:29:15,340 INFO noise_monitor.audio: Audio clip saved: car_20261124T212908_20f2f4de.wav
+2026-11-24 16:29:16,882 INFO noise_monitor: Vehicle: car      #1599 speed=0 km/h  closest=15.9 m  right_to_left
+2026-11-24 16:29:16,952 INFO noise_monitor.audio: Audio clip saved: car_20261124T212907_51d1e54a.wav
+2026-11-24 16:29:17,215 INFO noise_monitor: Vehicle: car      #1614 speed=0 km/h  closest=12.2 m  right_to_left
+2026-11-24 16:29:17,257 INFO noise_monitor.audio: Audio clip saved: car_20261124T212909_39438cde.wav
+2026-11-24 16:29:20,211 INFO noise_monitor: 15.0 fps | active tracks 1 | events 169 | not counted: too_short 199, stationary 271, no_line_crossing 57 | DB online, 10 queued | 70.8 dBA | mic 16000 Hz | lost 4864 | crc 10 | clips 171
+2026-11-24 16:29:27,412 INFO noise_monitor: Vehicle: car      #1657 speed=5 km/h  closest=3.2 m  left_to_right
+2026-11-24 16:29:27,472 INFO noise_monitor.audio: Audio clip saved: car_20261124T212914_6efb5af3.wav
+2026-11-24 16:29:29,484 INFO noise_monitor: Vehicle: car      #1667 speed=45 km/h  closest=15.3 m  right_to_left
+2026-11-24 16:29:29,523 INFO noise_monitor.audio: Audio clip saved: car_20261124T212923_4d174d9c.wav
+2026-11-24 16:29:30,220 INFO noise_monitor: 15.0 fps | active tracks 2 | events 171 | not counted: too_short 200, stationary 272, no_line_crossing 57 | DB online, 5 queued | 83.5 dBA | mic 16000 Hz | lost 4864 | crc 10 | clips 173
+2026-11-24 16:29:33,820 INFO noise_monitor: Vehicle: bus      #1675 speed=8 km/h  closest=5.0 m  left_to_right
+2026-11-24 16:29:33,861 INFO noise_monitor.audio: Audio clip saved: bus_20261124T212926_e75094e4.wav
+2026-11-24 16:29:37,554 INFO noise_monitor: Vehicle: car      #1679 speed=? km/h  closest=19.1 m  right_to_left
+2026-11-24 16:29:37,610 INFO noise_monitor.audio: Audio clip saved: car_20261124T212929_22b33b3e.wav
+2026-11-24 16:29:39,890 INFO noise_monitor: Vehicle: car      #1683 speed=39 km/h  closest=14.3 m  right_to_left
+2026-11-24 16:29:39,954 INFO noise_monitor.audio: Audio clip saved: car_20261124T212931_0c74d3f9.wav
+2026-11-24 16:29:40,221 INFO noise_monitor: 15.0 fps | active tracks 3 | events 174 | not counted: too_short 202, stationary 272, no_line_crossing 57 | DB online, 16 queued | 82.8 dBA | mic 16000 Hz | lost 4864 | crc 10 | clips 175
+2026-11-24 16:29:41,626 INFO noise_monitor: Vehicle: car      #1685 speed=39 km/h  closest=14.3 m  right_to_left
+2026-11-24 16:29:41,696 INFO noise_monitor.audio: Audio clip saved: car_20261124T212933_f88aa6a3.wav
+2026-11-24 16:29:44,693 INFO noise_monitor: Vehicle: car      #1689 speed=34 km/h  closest=13.8 m  right_to_left
+2026-11-24 16:29:44,737 INFO noise_monitor.audio: Audio clip saved: car_20261124T212937_0798dd6a.wav
+2026-11-24 16:29:46,092 INFO noise_monitor: Vehicle: car      #1694 speed=30 km/h  closest=13.2 m  right_to_left
+2026-11-24 16:29:46,149 INFO noise_monitor.audio: Audio clip saved: car_20261124T212940_2c6ef874.wav
+2026-11-24 16:29:48,227 INFO noise_monitor: Vehicle: car      #1702 speed=49 km/h  closest=3.6 m  left_to_right
+2026-11-24 16:29:48,292 INFO noise_monitor.audio: Audio clip saved: car_20261124T212942_1b2ce9c1.wav
+2026-11-24 16:29:50,094 INFO noise_monitor: Vehicle: car      #1701 speed=32 km/h  closest=14.0 m  right_to_left
+2026-11-24 16:29:50,152 INFO noise_monitor.audio: Audio clip saved: car_20261124T212943_fd5bb244.wav
+2026-11-24 16:29:50,227 INFO noise_monitor: 15.0 fps | active tracks 5 | events 179 | not counted: too_short 202, stationary 274, no_line_crossing 57 | DB online, 26 queued | 83.3 dBA | mic 16000 Hz | lost 4864 | crc 10 | clips 180
+2026-11-24 16:29:50,961 INFO noise_monitor: Vehicle: car      #1704 speed=51 km/h  closest=9.6 m  right_to_left
+2026-11-24 16:29:51,038 INFO noise_monitor.audio: Audio clip saved: car_20261124T212944_a1166379.wav
+2026-11-24 16:29:54,630 INFO noise_monitor: Vehicle: car      #1714 speed=28 km/h  closest=15.2 m  right_to_left
+2026-11-24 16:29:54,681 INFO noise_monitor.audio: Audio clip saved: car_20261124T212949_5d68439a.wav
+2026-11-24 16:29:55,829 INFO noise_monitor: Vehicle: car      #1705 speed=42 km/h  closest=13.0 m  right_to_left
+2026-11-24 16:29:55,884 INFO noise_monitor.audio: Audio clip saved: car_20261124T212945_95c6a374.wav
+2026-11-24 16:29:55,898 INFO noise_monitor: Vehicle: car      #1721 speed=48 km/h  closest=15.0 m  right_to_left
+2026-11-24 16:29:55,937 INFO noise_monitor.audio: Audio clip saved: car_20261124T212949_69d653dd.wav
+2026-11-24 16:30:00,229 INFO noise_monitor: 15.0 fps | active tracks 6 | events 183 | not counted: too_short 204, stationary 278, no_line_crossing 58 | DB online, 17 queued | 83.4 dBA | mic 16000 Hz | lost 4864 | crc 10 | clips 185
+2026-11-24 16:30:01,500 INFO noise_monitor: Vehicle: car      #1728 speed=34 km/h  closest=12.6 m  right_to_left
+2026-11-24 16:30:01,580 INFO noise_monitor.audio: Audio clip saved: car_20261124T212955_3022d205.wav
+2026-11-24 16:30:01,651 WARNING noise_monitor.audio: 256 samples (16 ms) lost on the USB link; filled with silence
+2026-11-24 16:30:01,653 WARNING noise_monitor.audio: 1 corrupted audio frame(s) discarded (CRC)
+2026-11-24 16:30:01,966 INFO noise_monitor: Vehicle: car      #1724 speed=35 km/h  closest=14.6 m  right_to_left
+2026-11-24 16:30:02,030 INFO noise_monitor.audio: Audio clip saved: car_20261124T212953_fe71a017.wav
+2026-11-24 16:30:06,436 INFO noise_monitor: Vehicle: truck    #1750 speed=40 km/h  closest=9.9 m  right_to_left
+2026-11-24 16:30:06,503 INFO noise_monitor.audio: Audio clip saved: truck_20261124T213001_580e3f03.wav
+2026-11-24 16:30:08,235 INFO noise_monitor: Vehicle: car      #1733 speed=38 km/h  closest=14.3 m  right_to_left
+2026-11-24 16:30:08,304 INFO noise_monitor.audio: Audio clip saved: car_20261124T212958_6d00c382.wav
+2026-11-24 16:30:10,234 INFO noise_monitor: 15.0 fps | active tracks 5 | events 187 | not counted: too_short 205, stationary 283, no_line_crossing 59 | DB online, 5 queued | 85.3 dBA | mic 16000 Hz | lost 5120 | crc 11 | clips 189
+2026-11-24 16:30:15,439 INFO noise_monitor: Vehicle: car      #1771 speed=41 km/h  closest=10.0 m  right_to_left
+2026-11-24 16:30:15,506 INFO noise_monitor.audio: Audio clip saved: car_20261124T213009_ee0017f6.wav
+2026-11-24 16:30:16,440 INFO noise_monitor: Vehicle: car      #1764 speed=42 km/h  closest=10.9 m  right_to_left
+2026-11-24 16:30:16,508 INFO noise_monitor.audio: Audio clip saved: car_20261124T213008_3fb1be65.wav
+2026-11-24 16:30:20,240 INFO noise_monitor: 15.0 fps | active tracks 10 | events 189 | not counted: too_short 216, stationary 292, no_line_crossing 62 | DB online, 24 queued | 75.3 dBA | mic 16000 Hz | lost 5120 | crc 11 | clips 191
+2026-11-24 16:30:20,708 INFO noise_monitor: Vehicle: car      #1788 speed=36 km/h  closest=10.1 m  right_to_left
+2026-11-24 16:30:20,741 INFO noise_monitor.audio: Audio clip saved: car_20261124T213012_62b1a1e0.wav
+2026-11-24 16:30:24,911 INFO noise_monitor: Vehicle: car      #1775 speed=1 km/h  closest=16.3 m  right_to_left
+2026-11-24 16:30:24,965 INFO noise_monitor.audio: Audio clip saved: car_20261124T213019_9fae0808.wav
+2026-11-24 16:30:25,016 WARNING noise_monitor.audio: 256 samples (16 ms) lost on the USB link; filled with silence
+2026-11-24 16:30:25,018 WARNING noise_monitor.audio: 1 corrupted audio frame(s) discarded (CRC)
+2026-11-24 16:30:30,244 INFO noise_monitor: 15.0 fps | active tracks 10 | events 191 | not counted: too_short 218, stationary 299, no_line_crossing 64 | DB online, 7 queued | 67.9 dBA | mic 16000 Hz | lost 5376 | crc 12 | clips 193
+2026-11-24 16:30:30,914 INFO noise_monitor: Vehicle: car      #1824 speed=35 km/h  closest=12.2 m  right_to_left
+2026-11-24 16:30:30,971 INFO noise_monitor.audio: Audio clip saved: car_20261124T213024_d8d7c9c1.wav
+2026-11-24 16:30:38,116 INFO noise_monitor: Vehicle: car      #1795 speed=? km/h  closest=? m  right_to_left
+2026-11-24 16:30:38,172 INFO noise_monitor.audio: Audio clip saved: car_20261124T213013_94601513.wav
+2026-11-24 16:30:40,249 INFO noise_monitor: 15.0 fps | active tracks 6 | events 193 | not counted: too_short 218, stationary 302, no_line_crossing 64 | DB online, 12 queued | 68.5 dBA | mic 16000 Hz | lost 5376 | crc 12 | clips 195
+2026-11-24 16:30:44,008 WARNING noise_monitor.audio: 1 corrupted audio frame(s) discarded (CRC)
+2026-11-24 16:30:44,052 WARNING noise_monitor.audio: 256 samples (16 ms) lost on the USB link; filled with silence
+2026-11-24 16:30:50,253 INFO noise_monitor: 15.0 fps | active tracks 5 | events 193 | not counted: too_short 219, stationary 303, no_line_crossing 64 | DB online, 18 queued | 68.2 dBA | mic 16000 Hz | lost 5632 | crc 13 | clips 195
+2026-11-24 16:31:00,258 INFO noise_monitor: 15.0 fps | active tracks 10 | events 193 | not counted: too_short 219, stationary 303, no_line_crossing 64 | DB online, 13 queued | 78.0 dBA | mic 16000 Hz | lost 5632 | crc 13 | clips 195
+2026-11-24 16:31:04,129 INFO noise_monitor: Vehicle: car      #1865 speed=39 km/h  closest=3.1 m  left_to_right
+2026-11-24 16:31:04,175 INFO noise_monitor.audio: Audio clip saved: car_20261124T213058_6cfb3f22.wav
+2026-11-24 16:31:10,262 INFO noise_monitor: 15.0 fps | active tracks 7 | events 194 | not counted: too_short 220, stationary 307, no_line_crossing 64 | DB online, 13 queued | 74.5 dBA | mic 16000 Hz | lost 5632 | crc 13 | clips 196
+2026-11-24 16:31:10,330 INFO noise_monitor: Vehicle: car      #1816 speed=? km/h  closest=? m  right_to_left
+2026-11-24 16:31:10,365 WARNING noise_monitor.audio: Clip car at 2026-11-24T21:30:25.055558+00:00 skipped: it is older than the audio buffer (audio.ring_seconds)
+2026-11-24 16:31:13,532 INFO noise_monitor: Vehicle: car      #1828 speed=? km/h  closest=? m  right_to_left
+2026-11-24 16:31:13,593 INFO noise_monitor.audio: Audio clip saved: car_20261124T213104_24cb4f39.wav
+2026-11-24 16:31:14,335 INFO noise_monitor: Vehicle: car      #1825 speed=0 km/h  closest=17.8 m  right_to_left
+2026-11-24 16:31:14,375 INFO noise_monitor.audio: Audio clip saved: car_20261124T213106_1f59e68a.wav
+2026-11-24 16:31:15,865 INFO noise_monitor: Vehicle: car      #1876 speed=46 km/h  closest=3.9 m  left_to_right
+2026-11-24 16:31:15,907 INFO noise_monitor.audio: Audio clip saved: car_20261124T213110_a3dc9889.wav
+2026-11-24 16:31:16,936 INFO noise_monitor: Vehicle: car      #1827 speed=0 km/h  closest=13.4 m  right_to_left
+2026-11-24 16:31:16,983 INFO noise_monitor.audio: Audio clip saved: car_20261124T213109_c9bd4d9b.wav
+2026-11-24 16:31:18,133 INFO noise_monitor: Vehicle: car      #1887 speed=49 km/h  closest=3.4 m  left_to_right
+2026-11-24 16:31:18,177 INFO noise_monitor.audio: Audio clip saved: car_20261124T213112_16b00998.wav
+2026-11-24 16:31:20,266 INFO noise_monitor: 15.0 fps | active tracks 6 | events 200 | not counted: too_short 224, stationary 311, no_line_crossing 64 | DB online, 21 queued | 82.8 dBA | mic 16000 Hz | lost 5632 | crc 13 | clips 201
+2026-11-24 16:31:20,535 INFO noise_monitor: Vehicle: car      #1903 speed=47 km/h  closest=3.4 m  left_to_right
+2026-11-24 16:31:20,600 INFO noise_monitor.audio: Audio clip saved: car_20261124T213114_f7bfbea5.wav
+2026-11-24 16:31:21,670 INFO noise_monitor: Vehicle: car      #1882 speed=16 km/h  closest=14.1 m  right_to_left
+2026-11-24 16:31:21,671 INFO noise_monitor: Vehicle: car      #1892 speed=15 km/h  closest=14.1 m  right_to_left
+2026-11-24 16:31:21,717 INFO noise_monitor.audio: Audio clip saved: car_20261124T213112_4e7cf55f.wav
+2026-11-24 16:31:21,725 INFO noise_monitor.audio: Audio clip saved: car_20261124T213113_a191678d.wav
+2026-11-24 16:31:23,937 INFO noise_monitor: Vehicle: car      #1905 speed=22 km/h  closest=12.5 m  right_to_left
+2026-11-24 16:31:23,998 INFO noise_monitor.audio: Audio clip saved: car_20261124T213116_1f56c8bf.wav
+2026-11-24 16:31:28,272 INFO noise_monitor: Vehicle: car      #1910 speed=24 km/h  closest=14.2 m  right_to_left
+2026-11-24 16:31:28,334 INFO noise_monitor.audio: Audio clip saved: car_20261124T213118_de466473.wav
+2026-11-24 16:31:30,271 INFO noise_monitor: 15.0 fps | active tracks 8 | events 205 | not counted: too_short 224, stationary 314, no_line_crossing 65 | DB online, 19 queued | 79.2 dBA | mic 16000 Hz | lost 5632 | crc 13 | clips 206
+2026-11-24 16:31:30,339 INFO noise_monitor: Vehicle: car      #1924 speed=59 km/h  closest=11.3 m  right_to_left
+2026-11-24 16:31:30,407 INFO noise_monitor: Vehicle: car      #1919 speed=27 km/h  closest=14.0 m  right_to_left
+2026-11-24 16:31:30,414 INFO noise_monitor.audio: Audio clip saved: car_20261124T213125_85aceeec.wav
+2026-11-24 16:31:30,444 INFO noise_monitor.audio: Audio clip saved: car_20261124T213123_d83952c6.wav
+2026-11-24 16:31:31,139 INFO noise_monitor: Vehicle: car      #1917 speed=27 km/h  closest=13.1 m  right_to_left
+2026-11-24 16:31:31,196 INFO noise_monitor.audio: Audio clip saved: car_20261124T213122_c313ca54.wav
+2026-11-24 16:31:35,541 INFO noise_monitor: Vehicle: car      #1929 speed=? km/h  closest=20.4 m  right_to_left
+2026-11-24 16:31:35,595 INFO noise_monitor.audio: Audio clip saved: car_20261124T213125_a1b3d192.wav
+2026-11-24 16:31:38,010 INFO noise_monitor: Vehicle: car      #1941 speed=26 km/h  closest=18.0 m  right_to_left
+2026-11-24 16:31:38,091 INFO noise_monitor.audio: Audio clip saved: car_20261124T213128_d88f6f86.wav
+2026-11-24 16:31:38,809 INFO noise_monitor: Vehicle: car      #1942 speed=30 km/h  closest=13.7 m  right_to_left
+2026-11-24 16:31:38,871 INFO noise_monitor.audio: Audio clip saved: car_20261124T213131_5572d597.wav
+2026-11-24 16:31:40,275 INFO noise_monitor: 15.0 fps | active tracks 3 | events 211 | not counted: too_short 226, stationary 316, no_line_crossing 66 | DB online, 25 queued | 75.3 dBA | mic 16000 Hz | lost 5632 | crc 13 | clips 212
+2026-11-24 16:31:41,477 INFO noise_monitor: Vehicle: bus      #1945 speed=20 km/h  closest=14.6 m  right_to_left
+2026-11-24 16:31:41,539 INFO noise_monitor.audio: Audio clip saved: bus_20261124T213135_4f351a92.wav
+2026-11-24 16:31:48,170 WARNING noise_monitor.audio: 256 samples (16 ms) lost on the USB link; filled with silence
+2026-11-24 16:31:48,171 WARNING noise_monitor.audio: 1 corrupted audio frame(s) discarded (CRC)
+2026-11-24 16:31:50,278 INFO noise_monitor: 15.0 fps | active tracks 1 | events 212 | not counted: too_short 227, stationary 317, no_line_crossing 66 | DB online, 6 queued | 75.6 dBA | mic 15999 Hz | lost 5888 | crc 14 | clips 213
+2026-11-24 16:31:59,236 INFO noise_monitor.recorder: Recording video segment data/video/seg_20261124T213159Z.mp4
+2026-11-24 16:32:00,282 INFO noise_monitor: 15.0 fps | active tracks 2 | events 212 | not counted: too_short 228, stationary 317, no_line_crossing 66 | DB online, 11 queued | 69.4 dBA | mic 15999 Hz | lost 5888 | crc 14 | clips 213
+2026-11-24 16:32:10,289 INFO noise_monitor: 15.0 fps | active tracks 2 | events 212 | not counted: too_short 229, stationary 318, no_line_crossing 66 | DB online, 8 queued | 70.2 dBA | mic 15999 Hz | lost 5888 | crc 14 | clips 213
+2026-11-24 16:32:20,361 INFO noise_monitor: 15.0 fps | active tracks 2 | events 212 | not counted: too_short 229, stationary 318, no_line_crossing 66 | DB online, 8 queued | 70.3 dBA | mic 15999 Hz | lost 5888 | crc 14 | clips 213
+2026-11-24 16:32:30,365 INFO noise_monitor: 15.0 fps | active tracks 2 | events 212 | not counted: too_short 229, stationary 318, no_line_crossing 66 | DB online, 4 queued | 70.3 dBA | mic 15999 Hz | lost 5888 | crc 14 | clips 213
+2026-11-24 16:32:40,370 INFO noise_monitor: 15.0 fps | active tracks 3 | events 212 | not counted: too_short 229, stationary 319, no_line_crossing 66 | DB online, 9 queued | 72.6 dBA | mic 15999 Hz | lost 5888 | crc 14 | clips 213
+2026-11-24 16:32:47,441 INFO noise_monitor: Vehicle: car      #1955 speed=1 km/h  closest=13.4 m  right_to_left
+2026-11-24 16:32:47,484 WARNING noise_monitor.audio: Clip car at 2026-11-24T21:31:39.346544+00:00 skipped: it is older than the audio buffer (audio.ring_seconds)
+2026-11-24 16:32:49,910 INFO noise_monitor: Vehicle: bus      #1981 speed=22 km/h  closest=3.1 m  left_to_right
+2026-11-24 16:32:49,975 INFO noise_monitor.audio: Audio clip saved: bus_20261124T213243_e8eb0209.wav
+2026-11-24 16:32:50,375 INFO noise_monitor: 15.0 fps | active tracks 2 | events 214 | not counted: too_short 231, stationary 322, no_line_crossing 67 | DB online, 16 queued | 85.1 dBA | mic 15999 Hz | lost 5888 | crc 14 | clips 213
+2026-11-24 16:32:59,835 WARNING noise_monitor.audio: 256 samples (16 ms) lost on the USB link; filled with silence
+2026-11-24 16:32:59,836 WARNING noise_monitor.audio: 1 corrupted audio frame(s) discarded (CRC)
+2026-11-24 16:33:00,380 INFO noise_monitor: 15.0 fps | active tracks 4 | events 214 | not counted: too_short 231, stationary 322, no_line_crossing 67 | DB online, 27 queued | 74.8 dBA | mic 15999 Hz | lost 5888 | crc 14 | clips 214
+2026-11-24 16:33:10,385 INFO noise_monitor: 15.0 fps | active tracks 9 | events 214 | not counted: too_short 232, stationary 323, no_line_crossing 67 | DB online, 18 queued | 86.6 dBA | mic 15999 Hz | lost 6144 | crc 15 | clips 214
+2026-11-24 16:33:11,919 INFO noise_monitor: Vehicle: car      #2008 speed=51 km/h  closest=5.1 m  left_to_right
+2026-11-24 16:33:11,988 INFO noise_monitor.audio: Audio clip saved: car_20261124T213306_f9500341.wav
+2026-11-24 16:33:14,387 INFO noise_monitor: Vehicle: car      #2016 speed=47 km/h  closest=4.4 m  left_to_right
+2026-11-24 16:33:14,440 INFO noise_monitor.audio: Audio clip saved: car_20261124T213308_5f30ac69.wav
+2026-11-24 16:33:14,788 INFO noise_monitor: Vehicle: car      #1991 speed=? km/h  closest=18.5 m  right_to_left
+2026-11-24 16:33:14,850 INFO noise_monitor.audio: Audio clip saved: car_20261124T213306_f93dfaa2.wav
+2026-11-24 16:33:15,254 INFO noise_monitor: Vehicle: car      #1996 speed=1 km/h  closest=13.2 m  right_to_left
+2026-11-24 16:33:15,295 INFO noise_monitor.audio: Audio clip saved: car_20261124T213309_10b8d6df.wav
+2026-11-24 16:33:20,388 INFO noise_monitor: 15.0 fps | active tracks 1 | events 218 | not counted: too_short 233, stationary 325, no_line_crossing 68 | DB online, 28 queued | 81.8 dBA | mic 15999 Hz | lost 6144 | crc 15 | clips 218
+2026-11-24 16:33:30,393 INFO noise_monitor: 15.0 fps | active tracks 5 | events 218 | not counted: too_short 233, stationary 325, no_line_crossing 68 | DB online, 26 queued | 87.7 dBA | mic 15999 Hz | lost 6144 | crc 15 | clips 218
+2026-11-24 16:33:30,597 INFO noise_monitor: Vehicle: car      #2001 speed=2 km/h  closest=0.5 m  left_to_right
+2026-11-24 16:33:30,672 INFO noise_monitor.audio: Audio clip saved: car_20261124T213311_106f2676.wav
+2026-11-24 16:33:36,063 INFO noise_monitor: Vehicle: car      #2028 speed=? km/h  closest=? m  right_to_left
+2026-11-24 16:33:36,104 INFO noise_monitor.audio: Audio clip saved: car_20261124T213326_b8b2182e.wav
+2026-11-24 16:33:40,394 INFO noise_monitor: 15.0 fps | active tracks 4 | events 220 | not counted: too_short 235, stationary 327, no_line_crossing 68 | DB online, 5 queued | 83.3 dBA | mic 15999 Hz | lost 6144 | crc 15 | clips 220
+2026-11-24 16:33:42,001 INFO noise_monitor: Vehicle: car      #2029 speed=16 km/h  closest=11.9 m  right_to_left
+2026-11-24 16:33:42,049 INFO noise_monitor.audio: Audio clip saved: car_20261124T213332_8d569aea.wav
+2026-11-24 16:33:44,200 INFO noise_monitor: Vehicle: car      #2031 speed=9 km/h  closest=9.7 m  right_to_left
+2026-11-24 16:33:44,247 INFO noise_monitor.audio: Audio clip saved: car_20261124T213336_5d1a58eb.wav
+2026-11-24 16:33:46,268 INFO noise_monitor: Vehicle: car      #2039 speed=48 km/h  closest=10.5 m  right_to_left
+2026-11-24 16:33:46,332 INFO noise_monitor.audio: Audio clip saved: car_20261124T213338_69d4d717.wav
+2026-11-24 16:33:49,600 INFO noise_monitor: Vehicle: car      #2043 speed=38 km/h  closest=9.8 m  right_to_left
+2026-11-24 16:33:49,665 INFO noise_monitor.audio: Audio clip saved: car_20261124T213341_63500d87.wav
+2026-11-24 16:33:50,403 INFO noise_monitor: 15.0 fps | active tracks 4 | events 224 | not counted: too_short 235, stationary 329, no_line_crossing 69 | DB online, 22 queued | 77.7 dBA | mic 15999 Hz | lost 6144 | crc 15 | clips 224
+2026-11-24 16:34:00,407 INFO noise_monitor: 15.0 fps | active tracks 3 | events 224 | not counted: too_short 236, stationary 334, no_line_crossing 69 | DB online, 27 queued | 81.6 dBA | mic 15999 Hz | lost 6144 | crc 15 | clips 224
+2026-11-24 16:34:04,079 INFO noise_monitor: Vehicle: car      #2049 speed=10 km/h  closest=14.8 m  right_to_left
+2026-11-24 16:34:04,132 INFO noise_monitor.audio: Audio clip saved: car_20261124T213355_a26dfeb2.wav
+2026-11-24 16:34:10,412 INFO noise_monitor: 15.0 fps | active tracks 3 | events 225 | not counted: too_short 236, stationary 334, no_line_crossing 69 | DB online, 27 queued | 82.1 dBA | mic 15999 Hz | lost 6144 | crc 15 | clips 225
+2026-11-24 16:34:20,416 INFO noise_monitor: 15.0 fps | active tracks 2 | events 225 | not counted: too_short 237, stationary 334, no_line_crossing 69 | DB online, 19 queued | 82.2 dBA | mic 15999 Hz | lost 6144 | crc 15 | clips 225
+2026-11-24 16:34:23,691 WARNING noise_monitor.audio: 1 corrupted audio frame(s) discarded (CRC)
+2026-11-24 16:34:23,719 WARNING noise_monitor.audio: 256 samples (16 ms) lost on the USB link; filled with silence
+2026-11-24 16:34:28,756 INFO noise_monitor: Vehicle: truck    #2036 speed=1 km/h  closest=10.6 m  right_to_left
+2026-11-24 16:34:28,810 WARNING noise_monitor.audio: Clip truck at 2026-11-24T21:33:42.652545+00:00 skipped: it is older than the audio buffer (audio.ring_seconds)
+2026-11-24 16:34:29,756 INFO noise_monitor: Vehicle: car      #2087 speed=41 km/h  closest=5.0 m  left_to_right
+2026-11-24 16:34:29,822 INFO noise_monitor.audio: Audio clip saved: car_20261124T213424_1cf28de7.wav
+2026-11-24 16:34:30,420 INFO noise_monitor: 15.0 fps | active tracks 4 | events 227 | not counted: too_short 241, stationary 335, no_line_crossing 69 | DB online, 19 queued | 82.8 dBA | mic 15999 Hz | lost 6400 | crc 16 | clips 225
+2026-11-24 16:34:40,426 INFO noise_monitor: 15.0 fps | active tracks 3 | events 227 | not counted: too_short 243, stationary 337, no_line_crossing 69 | DB online, 9 queued | 82.4 dBA | mic 15999 Hz | lost 6400 | crc 16 | clips 226
+2026-11-24 16:34:50,431 INFO noise_monitor: 15.0 fps | active tracks 3 | events 227 | not counted: too_short 244, stationary 337, no_line_crossing 69 | DB online, 47 queued | 85.3 dBA | mic 15999 Hz | lost 6400 | crc 16 | clips 226
+2026-11-24 16:35:00,436 INFO noise_monitor: 15.0 fps | active tracks 5 | events 227 | not counted: too_short 244, stationary 339, no_line_crossing 69 | DB online, 26 queued | 82.3 dBA | mic 15999 Hz | lost 6400 | crc 16 | clips 226
+2026-11-24 16:35:05,378 INFO noise_monitor: Vehicle: car      #2147 speed=55 km/h  closest=4.6 m  left_to_right
+2026-11-24 16:35:05,432 INFO noise_monitor.audio: Audio clip saved: car_20261124T213500_92fd75d7.wav
+2026-11-24 16:35:10,440 INFO noise_monitor: 15.0 fps | active tracks 7 | events 228 | not counted: too_short 248, stationary 341, no_line_crossing 69 | DB online, 24 queued | 84.1 dBA | mic 15999 Hz | lost 6400 | crc 16 | clips 227
+2026-11-24 16:35:13,376 INFO noise_monitor: Vehicle: car      #2159 speed=48 km/h  closest=6.5 m  left_to_right
+2026-11-24 16:35:13,415 INFO noise_monitor.audio: Audio clip saved: car_20261124T213508_bec29bed.wav
+2026-11-24 16:35:13,909 INFO noise_monitor: Vehicle: bicycle  #2174 speed=17 km/h  closest=1.1 m  left_to_right
+2026-11-24 16:35:13,976 INFO noise_monitor.audio: Audio clip saved: bicycle_20261124T213508_e15f8dc9.wav
+2026-11-24 16:35:18,645 INFO noise_monitor: Vehicle: bus      #2181 speed=8 km/h  closest=16.7 m  right_to_left
+2026-11-24 16:35:18,698 INFO noise_monitor.audio: Audio clip saved: bus_20261124T213512_f74ca1b3.wav
+2026-11-24 16:35:20,445 INFO noise_monitor: 15.0 fps | active tracks 4 | events 231 | not counted: too_short 256, stationary 345, no_line_crossing 70 | DB online, 29 queued | 81.2 dBA | mic 15999 Hz | lost 6400 | crc 16 | clips 230
+2026-11-24 16:35:23,781 INFO noise_monitor: Vehicle: car      #2207 speed=42 km/h  closest=3.7 m  left_to_right
+2026-11-24 16:35:23,822 INFO noise_monitor.audio: Audio clip saved: car_20261124T213518_ac7f35bc.wav
+2026-11-24 16:35:27,183 INFO noise_monitor: Vehicle: car      #2182 speed=8 km/h  closest=14.2 m  right_to_left
+2026-11-24 16:35:27,245 INFO noise_monitor.audio: Audio clip saved: car_20261124T213517_59ce88db.wav
+2026-11-24 16:35:30,449 INFO noise_monitor: 15.0 fps | active tracks 5 | events 233 | not counted: too_short 256, stationary 350, no_line_crossing 70 | DB online, 12 queued | 75.9 dBA | mic 15999 Hz | lost 6400 | crc 16 | clips 232
+2026-11-24 16:35:33,655 INFO noise_monitor: Vehicle: car      #2209 speed=24 km/h  closest=15.4 m  right_to_left
+2026-11-24 16:35:33,723 INFO noise_monitor.audio: Audio clip saved: car_20261124T213521_081b1d6a.wav
+2026-11-24 16:35:36,104 WARNING noise_monitor.audio: 256 samples (16 ms) lost on the USB link; filled with silence
+2026-11-24 16:35:36,106 WARNING noise_monitor.audio: 1 corrupted audio frame(s) discarded (CRC)
+2026-11-24 16:35:37,721 INFO noise_monitor: Vehicle: car      #2210 speed=14 km/h  closest=13.6 m  right_to_left
+2026-11-24 16:35:37,779 INFO noise_monitor.audio: Audio clip saved: car_20261124T213524_d6e49da4.wav
+2026-11-24 16:35:40,454 INFO noise_monitor: 15.0 fps | active tracks 3 | events 235 | not counted: too_short 258, stationary 350, no_line_crossing 70 | DB online, 20 queued | 70.1 dBA | mic 15999 Hz | lost 6656 | crc 17 | clips 234
+2026-11-24 16:35:46,981 INFO noise_monitor: Vehicle: car      #2214 speed=13 km/h  closest=13.8 m  right_to_left
+2026-11-24 16:35:47,034 INFO noise_monitor.audio: Audio clip saved: car_20261124T213528_306ebf5d.wav
+2026-11-24 16:35:50,007 WARNING noise_monitor.audio: 256 samples (16 ms) lost on the USB link; filled with silence
+2026-11-24 16:35:50,514 INFO noise_monitor: 15.0 fps | active tracks 0 | events 236 | not counted: too_short 259, stationary 352, no_line_crossing 71 | DB online, 11 queued | 72.3 dBA | mic 15999 Hz | lost 6912 | crc 17 | clips 235
+2026-11-24 16:35:50,932 INFO noise_monitor.audio: Audio clip saved: background_20261124T213545_60c6cb55.wav
+2026-11-24 16:36:00,521 INFO noise_monitor: 15.0 fps | active tracks 0 | events 236 | not counted: too_short 259, stationary 352, no_line_crossing 71 | DB online, 20 queued | 75.9 dBA | mic 15999 Hz | lost 6912 | crc 17 | clips 236
+2026-11-24 16:36:10,003 INFO noise_monitor: Vehicle: car      #2241 speed=41 km/h  closest=9.9 m  right_to_left
+2026-11-24 16:36:10,058 INFO noise_monitor.audio: Audio clip saved: car_20261124T213603_d166def1.wav
+2026-11-24 16:36:10,534 INFO noise_monitor: 15.0 fps | active tracks 3 | events 237 | not counted: too_short 259, stationary 352, no_line_crossing 71 | DB online, 13 queued | 76.2 dBA | mic 15999 Hz | lost 6912 | crc 17 | clips 237
+2026-11-24 16:36:20,008 INFO noise_monitor: Vehicle: car      #2243 speed=19 km/h  closest=13.1 m  right_to_left
+2026-11-24 16:36:20,048 INFO noise_monitor.audio: Audio clip saved: car_20261124T213609_d076923a.wav
+2026-11-24 16:36:20,341 INFO noise_monitor: Vehicle: car      #2246 speed=17 km/h  closest=12.9 m  right_to_left
+2026-11-24 16:36:20,400 INFO noise_monitor.audio: Audio clip saved: car_20261124T213611_554d4f98.wav
+2026-11-24 16:36:20,540 INFO noise_monitor: 15.0 fps | active tracks 6 | events 239 | not counted: too_short 260, stationary 355, no_line_crossing 71 | DB online, 10 queued | 88.9 dBA | mic 15999 Hz | lost 6912 | crc 17 | clips 237
+2026-11-24 16:36:21,808 INFO noise_monitor: Vehicle: car      #2256 speed=44 km/h  closest=3.2 m  left_to_right
+2026-11-24 16:36:21,847 INFO noise_monitor.audio: Audio clip saved: car_20261124T213616_011a2ebb.wav
+2026-11-24 16:36:26,412 INFO noise_monitor: Vehicle: car      #2251 speed=15 km/h  closest=13.4 m  right_to_left
+2026-11-24 16:36:26,466 INFO noise_monitor.audio: Audio clip saved: car_20261124T213614_5b6d41e9.wav
+2026-11-24 16:36:26,810 INFO noise_monitor: Vehicle: car      #2253 speed=10 km/h  closest=12.6 m  right_to_left
+2026-11-24 16:36:26,878 INFO noise_monitor.audio: Audio clip saved: car_20261124T213619_a3ae106f.wav
+2026-11-24 16:36:28,812 INFO noise_monitor: Vehicle: bus      #2268 speed=26 km/h  closest=3.1 m  left_to_right
+2026-11-24 16:36:28,856 INFO noise_monitor.audio: Audio clip saved: bus_20261124T213622_9e0a0576.wav
+2026-11-24 16:36:30,545 INFO noise_monitor: 15.0 fps | active tracks 10 | events 243 | not counted: too_short 262, stationary 358, no_line_crossing 71 | DB online, 31 queued | 78.7 dBA | mic 15999 Hz | lost 6912 | crc 17 | clips 243
+2026-11-24 16:36:33,347 INFO noise_monitor: Vehicle: car      #2280 speed=31 km/h  closest=10.2 m  right_to_left
+2026-11-24 16:36:33,387 INFO noise_monitor.audio: Audio clip saved: car_20261124T213625_79ae106b.wav
+2026-11-24 16:36:39,684 INFO noise_monitor: Vehicle: car      #2291 speed=7 km/h  closest=10.7 m  right_to_left
+2026-11-24 16:36:39,733 INFO noise_monitor.audio: Audio clip saved: car_20261124T213631_13c2069a.wav
+2026-11-24 16:36:40,549 INFO noise_monitor: 15.0 fps | active tracks 11 | events 245 | not counted: too_short 264, stationary 361, no_line_crossing 71 | DB online, 29 queued | 80.8 dBA | mic 15999 Hz | lost 6912 | crc 17 | clips 245
+2026-11-24 16:36:44,153 INFO noise_monitor: Vehicle: car      #2300 speed=36 km/h  closest=10.0 m  right_to_left
+2026-11-24 16:36:44,203 INFO noise_monitor.audio: Audio clip saved: car_20261124T213638_4bba17d9.wav
+2026-11-24 16:36:45,354 INFO noise_monitor: Vehicle: car      #2261 speed=6 km/h  closest=14.4 m  right_to_left
+2026-11-24 16:36:45,400 INFO noise_monitor.audio: Audio clip saved: car_20261124T213625_8711598c.wav
+2026-11-24 16:36:48,955 INFO noise_monitor: Vehicle: car      #2310 speed=41 km/h  closest=9.7 m  right_to_left
+2026-11-24 16:36:49,015 INFO noise_monitor.audio: Audio clip saved: car_20261124T213640_f04df450.wav
+2026-11-24 16:36:50,553 INFO noise_monitor: 15.0 fps | active tracks 11 | events 248 | not counted: too_short 264, stationary 373, no_line_crossing 71 | DB online, 17 queued | 77.3 dBA | mic 15999 Hz | lost 6912 | crc 17 | clips 248
+2026-11-24 16:36:50,688 INFO noise_monitor: Vehicle: car      #2320 speed=38 km/h  closest=9.7 m  right_to_left
+2026-11-24 16:36:50,742 INFO noise_monitor.audio: Audio clip saved: car_20261124T213644_3a942654.wav
+2026-11-24 16:36:53,489 INFO noise_monitor: Vehicle: car      #2325 speed=9 km/h  closest=10.1 m  right_to_left
+2026-11-24 16:36:53,546 INFO noise_monitor.audio: Audio clip saved: car_20261124T213646_17642577.wav
+2026-11-24 16:36:55,358 INFO noise_monitor: Vehicle: car      #2347 speed=49 km/h  closest=3.4 m  left_to_right
+2026-11-24 16:36:55,406 INFO noise_monitor.audio: Audio clip saved: car_20261124T213649_ddbe1c7e.wav
+2026-11-24 16:36:57,890 INFO noise_monitor: Vehicle: car      #2363 speed=44 km/h  closest=5.6 m  left_to_right
+2026-11-24 16:36:57,943 INFO noise_monitor.audio: Audio clip saved: car_20261124T213652_f894e07c.wav
+2026-11-24 16:36:58,292 INFO noise_monitor: Vehicle: car      #2364 speed=32 km/h  closest=4.4 m  left_to_right
+2026-11-24 16:36:58,359 INFO noise_monitor.audio: Audio clip saved: car_20261124T213652_aa4583ea.wav
+2026-11-24 16:36:59,241 INFO noise_monitor.recorder: Recording video segment data/video/seg_20261124T213659Z.mp4
+2026-11-24 16:37:00,226 INFO noise_monitor: Vehicle: car      #2359 speed=50 km/h  closest=3.5 m  left_to_right
+2026-11-24 16:37:00,278 INFO noise_monitor.audio: Audio clip saved: car_20261124T213654_45064d09.wav
+2026-11-24 16:37:00,557 INFO noise_monitor: 15.0 fps | active tracks 7 | events 254 | not counted: too_short 267, stationary 379, no_line_crossing 71 | DB online, 40 queued | 98.2 dBA | mic 15999 Hz | lost 6912 | crc 17 | clips 253
+2026-11-24 16:37:02,029 INFO noise_monitor: Vehicle: car      #2367 speed=44 km/h  closest=3.3 m  left_to_right
+2026-11-24 16:37:02,109 INFO noise_monitor.audio: Audio clip saved: car_20261124T213656_595a3c69.wav
+2026-11-24 16:37:03,093 INFO noise_monitor: Vehicle: car      #2332 speed=? km/h  closest=? m  right_to_left
+2026-11-24 16:37:03,137 INFO noise_monitor.audio: Audio clip saved: car_20261124T213651_5960efc3.wav
+2026-11-24 16:37:04,898 INFO noise_monitor: Vehicle: car      #2283 speed=0 km/h  closest=13.3 m  right_to_left
+2026-11-24 16:37:04,967 INFO noise_monitor.audio: Audio clip saved: car_20261124T213655_d2832383.wav
+2026-11-24 16:37:07,831 INFO noise_monitor: Vehicle: car      #2340 speed=2 km/h  closest=13.9 m  right_to_left
+2026-11-24 16:37:07,891 INFO noise_monitor.audio: Audio clip saved: car_20261124T213657_16d25246.wav
+2026-11-24 16:37:10,563 INFO noise_monitor: 15.0 fps | active tracks 6 | events 258 | not counted: too_short 269, stationary 379, no_line_crossing 71 | DB online, 26 queued | 78.0 dBA | mic 15999 Hz | lost 6912 | crc 17 | clips 258
+2026-11-24 16:37:11,165 INFO noise_monitor: Vehicle: car      #2351 speed=3 km/h  closest=3.4 m  right_to_left
+2026-11-24 16:37:11,230 INFO noise_monitor.audio: Audio clip saved: car_20261124T213700_86b2435c.wav
+2026-11-24 16:37:12,833 INFO noise_monitor: Vehicle: car      #2380 speed=15 km/h  closest=14.6 m  right_to_left
+2026-11-24 16:37:12,896 INFO noise_monitor.audio: Audio clip saved: car_20261124T213702_8a0adcc7.wav
+2026-11-24 16:37:16,767 INFO noise_monitor: Vehicle: car      #2382 speed=18 km/h  closest=14.3 m  right_to_left
+2026-11-24 16:37:16,817 INFO noise_monitor.audio: Audio clip saved: car_20261124T213705_4a67402f.wav
+2026-11-24 16:37:18,101 INFO noise_monitor: Vehicle: car      #2385 speed=22 km/h  closest=14.1 m  right_to_left
+2026-11-24 16:37:18,179 INFO noise_monitor.audio: Audio clip saved: car_20261124T213708_8aa44f78.wav
+2026-11-24 16:37:20,566 INFO noise_monitor: 15.0 fps | active tracks 5 | events 262 | not counted: too_short 269, stationary 379, no_line_crossing 71 | DB online, 19 queued | 72.2 dBA | mic 15999 Hz | lost 6912 | crc 17 | clips 262
+2026-11-24 16:37:21,236 INFO noise_monitor: Vehicle: car      #2389 speed=20 km/h  closest=13.9 m  right_to_left
+2026-11-24 16:37:21,287 INFO noise_monitor.audio: Audio clip saved: car_20261124T213710_850c60ea.wav
+2026-11-24 16:37:29,772 INFO noise_monitor: Vehicle: car      #2390 speed=5 km/h  closest=18.8 m  right_to_left
+2026-11-24 16:37:29,836 INFO noise_monitor.audio: Audio clip saved: car_20261124T213719_6b0103a3.wav
+2026-11-24 16:37:30,572 INFO noise_monitor: 15.0 fps | active tracks 2 | events 264 | not counted: too_short 271, stationary 379, no_line_crossing 71 | DB online, 14 queued | 80.7 dBA | mic 15999 Hz | lost 6912 | crc 17 | clips 264
+2026-11-24 16:37:40,576 INFO noise_monitor: 15.0 fps | active tracks 2 | events 264 | not counted: too_short 271, stationary 379, no_line_crossing 71 | DB online, 14 queued | 73.6 dBA | mic 15999 Hz | lost 6912 | crc 17 | clips 264
+2026-11-24 16:37:50,580 INFO noise_monitor: 15.0 fps | active tracks 4 | events 264 | not counted: too_short 271, stationary 380, no_line_crossing 71 | DB online, 8 queued | 86.0 dBA | mic 15999 Hz | lost 6912 | crc 17 | clips 264
+2026-11-24 16:37:52,050 INFO noise_monitor: Vehicle: car      #2398 speed=29 km/h  closest=13.6 m  right_to_left
+2026-11-24 16:37:52,107 INFO noise_monitor.audio: Audio clip saved: car_20261124T213744_c3c59fee.wav
+2026-11-24 16:37:56,252 INFO noise_monitor: Vehicle: car      #2402 speed=20 km/h  closest=2.9 m  left_to_right
+2026-11-24 16:37:56,336 INFO noise_monitor.audio: Audio clip saved: car_20261124T213749_9356cc9a.wav
+2026-11-24 16:38:00,586 INFO noise_monitor: 15.0 fps | active tracks 7 | events 266 | not counted: too_short 273, stationary 382, no_line_crossing 72 | DB online, 25 queued | 79.9 dBA | mic 15999 Hz | lost 6912 | crc 17 | clips 266
+2026-11-24 16:38:06,858 INFO noise_monitor: Vehicle: car      #2426 speed=36 km/h  closest=10.0 m  right_to_left
+2026-11-24 16:38:06,924 INFO noise_monitor.audio: Audio clip saved: car_20261124T213758_dd8e1bb1.wav
+2026-11-24 16:38:10,591 INFO noise_monitor: 15.0 fps | active tracks 6 | events 267 | not counted: too_short 273, stationary 385, no_line_crossing 73 | DB online, 15 queued | 72.9 dBA | mic 15999 Hz | lost 6912 | crc 17 | clips 267
+2026-11-24 16:38:20,196 INFO noise_monitor: Vehicle: car      #2438 speed=23 km/h  closest=9.7 m  right_to_left
+2026-11-24 16:38:20,247 INFO noise_monitor.audio: Audio clip saved: car_20261124T213812_19b1ce4a.wav
+2026-11-24 16:38:20,596 INFO noise_monitor: 15.0 fps | active tracks 10 | events 268 | not counted: too_short 274, stationary 387, no_line_crossing 73 | DB online, 13 queued | 72.6 dBA | mic 15999 Hz | lost 6912 | crc 17 | clips 268
+2026-11-24 16:38:30,601 INFO noise_monitor: 15.0 fps | active tracks 9 | events 268 | not counted: too_short 274, stationary 388, no_line_crossing 73 | DB online, 19 queued | 70.1 dBA | mic 15999 Hz | lost 6912 | crc 17 | clips 268
+2026-11-24 16:38:40,605 INFO noise_monitor: 15.0 fps | active tracks 10 | events 268 | not counted: too_short 274, stationary 389, no_line_crossing 73 | DB online, 20 queued | 70.0 dBA | mic 15999 Hz | lost 6912 | crc 17 | clips 268
+2026-11-24 16:38:41,276 INFO noise_monitor: Vehicle: car      #2417 speed=24 km/h  closest=14.2 m  right_to_left
+2026-11-24 16:38:41,317 WARNING noise_monitor.audio: Clip car at 2026-11-24T21:37:55.181327+00:00 skipped: it is older than the audio buffer (audio.ring_seconds)
+2026-11-24 16:38:50,611 INFO noise_monitor: 15.0 fps | active tracks 10 | events 269 | not counted: too_short 275, stationary 390, no_line_crossing 74 | DB online, 11 queued | 72.9 dBA | mic 15999 Hz | lost 6912 | crc 17 | clips 268
+2026-11-24 16:38:50,813 INFO noise_monitor: Vehicle: car      #2465 speed=30 km/h  closest=2.9 m  left_to_right
+2026-11-24 16:38:50,855 INFO noise_monitor.audio: Audio clip saved: car_20261124T213844_cfc91dd1.wav
+2026-11-24 16:39:00,615 INFO noise_monitor: 15.0 fps | active tracks 9 | events 270 | not counted: too_short 277, stationary 399, no_line_crossing 76 | DB online, 37 queued | 75.3 dBA | mic 15999 Hz | lost 6912 | crc 17 | clips 269
+2026-11-24 16:39:03,352 INFO noise_monitor: Vehicle: car      #2429 speed=25 km/h  closest=13.4 m  right_to_left
+2026-11-24 16:39:03,392 WARNING noise_monitor.audio: Clip car at 2026-11-24T21:38:02.608254+00:00 skipped: it is older than the audio buffer (audio.ring_seconds)
+2026-11-24 16:39:04,487 INFO noise_monitor: Vehicle: car      #2484 speed=0 km/h  closest=19.3 m  right_to_left
+2026-11-24 16:39:04,536 INFO noise_monitor.audio: Audio clip saved: car_20261124T213856_0040d68a.wav
+2026-11-24 16:39:06,153 INFO noise_monitor: Vehicle: car      #2490 speed=3 km/h  closest=19.0 m  right_to_left
+2026-11-24 16:39:06,203 INFO noise_monitor.audio: Audio clip saved: car_20261124T213859_2d28fffe.wav
+2026-11-24 16:39:08,954 INFO noise_monitor: Vehicle: car      #2513 speed=19 km/h  closest=15.9 m  right_to_left
+2026-11-24 16:39:08,990 INFO noise_monitor.audio: Audio clip saved: car_20261124T213902_b3fe828f.wav
+2026-11-24 16:39:10,620 INFO noise_monitor: 15.0 fps | active tracks 6 | events 274 | not counted: too_short 282, stationary 401, no_line_crossing 76 | DB online, 59 queued | 70.3 dBA | mic 15999 Hz | lost 6912 | crc 17 | clips 272
+2026-11-24 16:39:10,957 INFO noise_monitor: Vehicle: car      #2517 speed=22 km/h  closest=15.7 m  right_to_left
+2026-11-24 16:39:11,015 INFO noise_monitor.audio: Audio clip saved: car_20261124T213905_0bd33488.wav
+2026-11-24 16:39:14,623 INFO noise_monitor: Vehicle: car      #2518 speed=10 km/h  closest=14.9 m  right_to_left
+2026-11-24 16:39:14,689 INFO noise_monitor.audio: Audio clip saved: car_20261124T213907_7109dc03.wav
+2026-11-24 16:39:17,737 WARNING noise_monitor.audio: 256 samples (16 ms) lost on the USB link; filled with silence
+2026-11-24 16:39:20,625 INFO noise_monitor: 15.0 fps | active tracks 4 | events 276 | not counted: too_short 282, stationary 402, no_line_crossing 76 | DB online, 139 queued | 69.1 dBA | mic 15999 Hz | lost 7168 | crc 17 | clips 274
+2026-11-24 16:39:24,430 INFO noise_monitor: Vehicle: car      #2464 speed=1 km/h  closest=3.1 m  left_to_right
+2026-11-24 16:39:24,465 WARNING noise_monitor.audio: Clip car at 2026-11-24T21:38:49.434356+00:00 skipped: it is older than the audio buffer (audio.ring_seconds)
+2026-11-24 16:39:30,432 INFO noise_monitor: Vehicle: car      #2491 speed=1 km/h  closest=3.2 m  left_to_right
+2026-11-24 16:39:30,482 INFO noise_monitor.audio: Audio clip saved: car_20261124T213923_743e85e2.wav
+2026-11-24 16:39:30,629 INFO noise_monitor: 15.0 fps | active tracks 5 | events 278 | not counted: too_short 282, stationary 402, no_line_crossing 76 | DB online, 224 queued | 81.1 dBA | mic 15999 Hz | lost 7168 | crc 17 | clips 274
+2026-11-24 16:39:33,768 INFO noise_monitor: Vehicle: car      #2499 speed=1 km/h  closest=3.6 m  left_to_right
+2026-11-24 16:39:33,814 INFO noise_monitor.audio: Audio clip saved: car_20261124T213927_000910b4.wav
+2026-11-24 16:39:39,835 INFO noise_monitor: Vehicle: car      #2525 speed=20 km/h  closest=13.6 m  right_to_left
+2026-11-24 16:39:39,879 INFO noise_monitor.audio: Audio clip saved: car_20261124T213932_291aa39a.wav
+2026-11-24 16:39:40,634 INFO noise_monitor: 15.0 fps | active tracks 6 | events 280 | not counted: too_short 282, stationary 403, no_line_crossing 77 | DB online, 309 queued | 81.0 dBA | mic 15999 Hz | lost 7168 | crc 17 | clips 277
+2026-11-24 16:39:42,567 INFO noise_monitor: Vehicle: car      #2532 speed=27 km/h  closest=13.5 m  right_to_left
+2026-11-24 16:39:42,608 INFO noise_monitor.audio: Audio clip saved: car_20261124T213934_e383efd4.wav
+2026-11-24 16:39:46,439 INFO noise_monitor: Vehicle: car      #2521 speed=21 km/h  closest=2.9 m  left_to_right
+2026-11-24 16:39:46,491 INFO noise_monitor.audio: Audio clip saved: car_20261124T213939_4793c16f.wav
+2026-11-24 16:39:50,639 INFO noise_monitor: 15.0 fps | active tracks 6 | events 282 | not counted: too_short 288, stationary 407, no_line_crossing 78 | DB online, 394 queued | 76.2 dBA | mic 15999 Hz | lost 7168 | crc 17 | clips 279
+2026-11-24 16:39:51,374 INFO noise_monitor: Vehicle: car      #2559 speed=20 km/h  closest=11.6 m  right_to_left
+2026-11-24 16:39:51,423 INFO noise_monitor.audio: Audio clip saved: car_20261124T213941_1f46269a.wav
+2026-11-24 16:40:00,642 INFO noise_monitor: 15.0 fps | active tracks 5 | events 283 | not counted: too_short 288, stationary 409, no_line_crossing 78 | DB online, 447 queued | 78.4 dBA | mic 15999 Hz | lost 7168 | crc 17 | clips 280
+2026-11-24 16:40:05,115 INFO noise_monitor: Vehicle: car      #2587 speed=37 km/h  closest=9.1 m  right_to_left
+2026-11-24 16:40:05,157 INFO noise_monitor.audio: Audio clip saved: car_20261124T213959_485bd6d1.wav
+2026-11-24 16:40:07,449 INFO noise_monitor: Vehicle: car      #2575 speed=23 km/h  closest=14.1 m  right_to_left
+2026-11-24 16:40:07,496 INFO noise_monitor.audio: Audio clip saved: car_20261124T213946_b6ff38e5.wav
+2026-11-24 16:40:10,647 INFO noise_monitor: 15.0 fps | active tracks 8 | events 285 | not counted: too_short 289, stationary 409, no_line_crossing 80 | DB online, 532 queued | 80.4 dBA | mic 15999 Hz | lost 7168 | crc 17 | clips 282
+2026-11-24 16:40:12,918 INFO noise_monitor: Vehicle: car      #2588 speed=10 km/h  closest=10.0 m  right_to_left
+2026-11-24 16:40:12,967 INFO noise_monitor.audio: Audio clip saved: car_20261124T214004_0a927c50.wav
+2026-11-24 16:40:14,786 INFO noise_monitor: Vehicle: car      #2599 speed=53 km/h  closest=3.4 m  left_to_right
+2026-11-24 16:40:14,857 INFO noise_monitor.audio: Audio clip saved: car_20261124T214009_e01f4ebb.wav
+2026-11-24 16:40:16,589 INFO noise_monitor: Vehicle: car      #2590 speed=1 km/h  closest=11.8 m  right_to_left
+2026-11-24 16:40:16,641 INFO noise_monitor.audio: Audio clip saved: car_20261124T214010_f539863d.wav
+2026-11-24 16:40:16,986 INFO noise_monitor: Vehicle: car      #2602 speed=44 km/h  closest=3.8 m  left_to_right
+2026-11-24 16:40:17,052 INFO noise_monitor.audio: Audio clip saved: car_20261124T214011_94ef6ec9.wav
+2026-11-24 16:40:17,318 INFO noise_monitor: Vehicle: car      #2583 speed=16 km/h  closest=14.1 m  right_to_left
+2026-11-24 16:40:17,364 INFO noise_monitor.audio: Audio clip saved: car_20261124T213951_82e79964.wav
+2026-11-24 16:40:18,212 WARNING noise_monitor.audio: 256 samples (16 ms) lost on the USB link; filled with silence
+2026-11-24 16:40:20,654 INFO noise_monitor: 15.0 fps | active tracks 8 | events 290 | not counted: too_short 289, stationary 414, no_line_crossing 80 | DB online, 618 queued | 73.1 dBA | mic 15999 Hz | lost 7424 | crc 17 | clips 287
+2026-11-24 16:40:21,522 INFO noise_monitor: Vehicle: truck    #2613 speed=13 km/h  closest=8.7 m  right_to_left
+2026-11-24 16:40:21,584 INFO noise_monitor.audio: Audio clip saved: truck_20261124T214015_fe3dc103.wav
+2026-11-24 16:40:29,326 INFO noise_monitor: Vehicle: car      #2616 speed=3 km/h  closest=9.6 m  right_to_left
+2026-11-24 16:40:29,377 INFO noise_monitor.audio: Audio clip saved: car_20261124T214023_69b8be62.wav
+2026-11-24 16:40:30,657 INFO noise_monitor: 15.0 fps | active tracks 8 | events 292 | not counted: too_short 291, stationary 416, no_line_crossing 80 | DB online, 703 queued | 68.4 dBA | mic 15999 Hz | lost 7424 | crc 17 | clips 289
+2026-11-24 16:40:40,662 INFO noise_monitor: 15.0 fps | active tracks 5 | events 292 | not counted: too_short 292, stationary 420, no_line_crossing 80 | DB online, 784 queued | 67.5 dBA | mic 15999 Hz | lost 7424 | crc 17 | clips 289
+2026-11-24 16:40:50,667 INFO noise_monitor: 15.0 fps | active tracks 5 | events 292 | not counted: too_short 293, stationary 421, no_line_crossing 80 | DB online, 865 queued | 76.6 dBA | mic 15999 Hz | lost 7424 | crc 17 | clips 289
+2026-11-24 16:40:57,070 INFO noise_monitor: Vehicle: car      #2644 speed=17 km/h  closest=3.2 m  left_to_right
+2026-11-24 16:40:57,120 INFO noise_monitor.audio: Audio clip saved: car_20261124T214050_eda1887d.wav
+2026-11-24 16:41:00,569 WARNING noise_monitor.audio: 256 samples (16 ms) lost on the USB link; filled with silence
+2026-11-24 16:41:00,570 WARNING noise_monitor.audio: 1 corrupted audio frame(s) discarded (CRC)
+2026-11-24 16:41:00,671 INFO noise_monitor: 15.0 fps | active tracks 5 | events 293 | not counted: too_short 293, stationary 428, no_line_crossing 80 | DB online, 947 queued | 72.3 dBA | mic 15999 Hz | lost 7424 | crc 17 | clips 290
+2026-11-24 16:41:06,077 INFO noise_monitor: Vehicle: car      #2659 speed=9 km/h  closest=3.2 m  left_to_right
+2026-11-24 16:41:06,136 INFO noise_monitor.audio: Audio clip saved: car_20261124T214058_10e00bb6.wav
+2026-11-24 16:41:10,676 INFO noise_monitor: 15.0 fps | active tracks 7 | events 294 | not counted: too_short 294, stationary 433, no_line_crossing 81 | DB online, 1026 queued | 83.9 dBA | mic 15999 Hz | lost 7680 | crc 18 | clips 291
+2026-11-24 16:41:11,746 INFO noise_monitor: Vehicle: car      #2675 speed=50 km/h  closest=3.6 m  left_to_right
+2026-11-24 16:41:11,806 INFO noise_monitor.audio: Audio clip saved: car_20261124T214106_3e515ea1.wav
+2026-11-24 16:41:12,345 INFO noise_monitor: Vehicle: car      #2670 speed=? km/h  closest=? m  right_to_left
+2026-11-24 16:41:12,413 INFO noise_monitor.audio: Audio clip saved: car_20261124T214101_6e874345.wav
+2026-11-24 16:41:13,946 INFO noise_monitor: Vehicle: car      #2671 speed=19 km/h  closest=15.8 m  right_to_left
+2026-11-24 16:41:14,007 INFO noise_monitor.audio: Audio clip saved: car_20261124T214103_37b4b886.wav
+2026-11-24 16:41:15,615 INFO noise_monitor: Vehicle: car      #2679 speed=24 km/h  closest=15.6 m  right_to_left
+2026-11-24 16:41:15,674 INFO noise_monitor.audio: Audio clip saved: car_20261124T214109_3956532b.wav
+2026-11-24 16:41:17,147 INFO noise_monitor: Vehicle: car      #2673 speed=15 km/h  closest=12.1 m  right_to_left
+2026-11-24 16:41:17,222 INFO noise_monitor.audio: Audio clip saved: car_20261124T214107_e3aeeaee.wav
+2026-11-24 16:41:18,751 WARNING noise_monitor.audio: 256 samples (16 ms) lost on the USB link; filled with silence
+2026-11-24 16:41:18,752 WARNING noise_monitor.audio: 1 corrupted audio frame(s) discarded (CRC)
+2026-11-24 16:41:20,551 INFO noise_monitor: Vehicle: car      #2680 speed=22 km/h  closest=9.2 m  right_to_left
+2026-11-24 16:41:20,552 INFO noise_monitor: Vehicle: car      #2684 speed=27 km/h  closest=14.3 m  right_to_left
+2026-11-24 16:41:20,619 INFO noise_monitor.audio: Audio clip saved: car_20261124T214110_fee196bc.wav
+2026-11-24 16:41:20,626 INFO noise_monitor.audio: Audio clip saved: car_20261124T214111_e2af1299.wav
+2026-11-24 16:41:20,689 INFO noise_monitor: 15.0 fps | active tracks 6 | events 301 | not counted: too_short 295, stationary 435, no_line_crossing 81 | DB online, 1117 queued | 77.9 dBA | mic 15999 Hz | lost 7936 | crc 19 | clips 296
+2026-11-24 16:41:24,484 INFO noise_monitor: Vehicle: car      #2690 speed=28 km/h  closest=13.5 m  right_to_left
+2026-11-24 16:41:24,545 INFO noise_monitor.audio: Audio clip saved: car_20261124T214114_ea483484.wav
+2026-11-24 16:41:25,016 INFO noise_monitor: Vehicle: car      #2693 speed=28 km/h  closest=13.2 m  right_to_left
+2026-11-24 16:41:25,075 INFO noise_monitor.audio: Audio clip saved: car_20261124T214116_decc8f28.wav
+2026-11-24 16:41:26,485 INFO noise_monitor: Vehicle: car      #2697 speed=25 km/h  closest=13.7 m  right_to_left
+2026-11-24 16:41:26,550 INFO noise_monitor.audio: Audio clip saved: car_20261124T214120_7fa61a4d.wav
+2026-11-24 16:41:30,752 INFO noise_monitor: 15.0 fps | active tracks 4 | events 304 | not counted: too_short 298, stationary 439, no_line_crossing 82 | DB online, 1204 queued | 79.9 dBA | mic 15999 Hz | lost 7936 | crc 19 | clips 301
+2026-11-24 16:41:33,891 INFO noise_monitor: Shutting down...
+2026-11-24 16:41:33,942 INFO noise_monitor.audio: Audio clip saved: car_20261124T214127_24efd6b3.wav
+2026-11-24 16:41:35,109 INFO noise_monitor.audio: Audio clip saved: car_20261124T214130_a3091ffc.wav

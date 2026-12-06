@@ -1,0 +1,11 @@
+# Grafana loads every dashboard JSON in /var/lib/grafana/dashboards at startup.
+apiVersion: 1
+
+providers:
+  - name: noise-monitor
+    folder: ""
+    type: file
+    disableDeletion: true
+    allowUiUpdates: true          # you can tweak panels in the browser (save to keep them)
+    options:
+      path: /var/lib/grafana/dashboards

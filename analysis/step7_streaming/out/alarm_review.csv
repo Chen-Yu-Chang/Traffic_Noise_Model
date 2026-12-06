@@ -1,0 +1,13 @@
+id,session,local_time,seen_in_video,bus_present
+1,field1,16:34:53,many cars waiting at the traffic light (not moving so not logged),no
+2,field1,16:35:58,no vehicle nearby,no
+3,field2,17:39:20,near lane waiting at the traffic light (not moving so not logged),no
+4,field2,17:42:43,a car,no
+5,field2,17:50:48,a bus waiting at the traffic light on the right (did not cross the line),yes
+6,field2,17:50:54,the same bus still waiting (continuation of 5),yes
+7,field2,17:53:37,a bus passes,yes
+8,field2,17:55:44,no vehicle in view but other vehicles can be heard,no
+9,field2,17:58:28,a bus and a car,yes
+10,field2,17:58:54,a car in the near lane; far lane waiting at the light with cars and buses,yes
+11,field2,17:59:11,continuation of 10,yes
+12,field2,17:59:55,a bus stopped on the count line with another bus behind it,yes

@@ -1,0 +1,221 @@
+#!/usr/bin/env bash
+# =====================================================================
+#  nm  -  one-word commands for the Street Noise Monitor (run ON THE JETSON)
+#
+#    ./nm check              is everything ready? (GPU, camera, mic, database, disk)
+#    ./nm start "notes"      start recording in the background (survives SSH logout)
+#    ./nm start --predict    start without saving video/audio files
+#    ./nm status             running? latest numbers, last vehicles, disk use
+#    ./nm log                follow the live log (Ctrl+C only stops watching)
+#    ./nm stop               stop cleanly (saves the last vehicle + clips)
+#
+#    ./nm test-camera        camera only, 10 s
+#    ./nm test-audio         microphone only, live dB meter (clap to test)
+#    ./nm check-mic          microphone wiring/stream health check (teammate's tool)
+#    ./nm av-sync            30 s clap test: is sound lined up with video? (teammate's tool)
+#    ./nm replay-audio DIR   run a recorded av-sync folder through the audio pipeline
+#    ./nm calibrate          calibrate the mic against a reference meter
+#    ./nm set <key> <value>  change a setting, e.g. ./nm set recording.video true
+#    ./nm get <key>          show a setting,  e.g. ./nm get audio.calibration_offset_db
+#    ./nm migrate-config     shrink an old full config.yaml to only your changes
+#    ./nm export             data/local.db -> CSV files in data/export/
+#    ./nm build-engine       (re)build the TensorRT YOLO model
+#    ./nm tests              run the automated tests
+# =====================================================================
+
+set -uo pipefail
+DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+cd "$DIR" || exit 1
+VENV="${NM_VENV:-$HOME/noise-env}"
+SESSION="noise"
+LOG_DIR="$DIR/data/logs"
+LATEST="$LOG_DIR/latest.log"
+
+export YOLO_AUTOINSTALL=false
+[ -f "$HOME/jetson-constraints.txt" ] && export PIP_CONSTRAINT="$HOME/jetson-constraints.txt"
+[ -d /usr/local/cuda/bin ] && export PATH="/usr/local/cuda/bin:$PATH"
+
+G=$'\033[32m'; R=$'\033[31m'; Y=$'\033[33m'; B=$'\033[1m'; N=$'\033[0m'
+ok()   { echo "  ${G}✔${N} $*"; }
+bad()  { echo "  ${R}✘${N} $*"; }
+warn() { echo "  ${Y}!${N} $*"; }
+
+activate() {
+  if [ -f "$VENV/bin/activate" ]; then
+    # shellcheck disable=SC1091
+    source "$VENV/bin/activate"
+  else
+    echo "${R}Python environment not found at $VENV${N} (set NM_VENV=/path/to/env)"; exit 1
+  fi
+}
+running() { tmux has-session -t "$SESSION" 2>/dev/null; }
+py() { python3 -; }
+
+usage() { sed -n '3,23p' "$0" | sed 's/^# \{0,1\}//'; }
+
+# ---------------------------------------------------------------- check
+cmd_check() {
+  activate
+  echo "${B}Street Noise Monitor - readiness check${N}"
+
+  # GPU / CUDA
+  if out=$(python3 -c "import torch; print(torch.__version__, torch.version.cuda, torch.cuda.is_available())" 2>&1); then
+    set -- $out
+    if [ "${3:-}" = "True" ]; then ok "PyTorch $1, CUDA $2, GPU available"
+    else bad "PyTorch $1 cannot use the GPU (CUDA $2). Reinstall the Jetson PyTorch wheel"; fi
+  else bad "PyTorch not importable: $(echo "$out" | tail -1)"; fi
+
+  if python3 -c "import tensorrt" 2>/dev/null; then ok "TensorRT $(python3 -c 'import tensorrt; print(tensorrt.__version__)')"
+  else bad "TensorRT Python package missing: sudo apt install python3-libnvinfer"; fi
+
+  model=$(python3 scripts/set_config.py detector.model 2>/dev/null)
+  if [ -f "$model" ]; then ok "YOLO engine $model"
+  else warn "YOLO engine $model not found -> run ./nm build-engine (slower .pt model used until then)"; fi
+
+  # Camera
+  usb=$(lsusb -t 2>/dev/null | grep "Driver=uvcvideo" | head -1)
+  if [ -z "$usb" ]; then bad "Camera not found (check the USB cable)"
+  elif echo "$usb" | grep -qE "5000M|10000M"; then ok "D455 camera on USB 3"
+  else bad "D455 camera is on USB 2 (480M): flip the USB-C plug / use the USB 3 cable"; fi
+
+  # Microphone (ESP32)
+  audio_on=$(python3 scripts/set_config.py audio.enabled 2>/dev/null)
+  port=$(python3 scripts/set_config.py audio.port 2>/dev/null)
+  if [ "$port" = "auto" ] || [ -z "$port" ]; then
+    port=$(ls /dev/serial/by-id/* /dev/ttyUSB* /dev/ttyACM* 2>/dev/null | head -1)
+  elif [ ! -e "$port" ]; then port=""; fi
+  if [ "$audio_on" != "True" ]; then warn "Microphone disabled in config (audio.enabled)"
+  elif [ -z "$port" ]; then bad "ESP32 not found (no /dev/ttyUSB* or /dev/ttyACM*). Check the cable; try: sudo apt remove brltty"
+  elif ! id -nG | grep -qw dialout; then bad "ESP32 found ($port) but no permission: sudo usermod -aG dialout \$USER, then log in again"
+  else
+    users=$(python3 -c "import sys; sys.path.insert(0,'.'); from noise_monitor.aud1 import port_users; print('; '.join(f'PID {p} {c}' for p,c in port_users('$port')))" 2>/dev/null)
+    if [ -n "$users" ] && ! running; then bad "ESP32 on $port is busy in another program ($users): stop it first"
+    else ok "ESP32 microphone on $port"; fi
+  fi
+
+  # Database
+  dsn=$(python3 scripts/set_config.py database.postgres_dsn 2>/dev/null)
+  if [ -z "$dsn" ]; then warn "Database: local-only mode (data stays in data/local.db). Run ./laptop.sh connect-db on your laptop to send it there"
+  elif python3 - "$dsn" <<'EOF' 2>/dev/null
+import sys, psycopg
+psycopg.connect(sys.argv[1], connect_timeout=3).close()
+EOF
+  then ok "Database reachable ($(echo "$dsn" | sed -E 's#.*@([^/]+)/.*#\1#'))"
+  else bad "Database NOT reachable at $(echo "$dsn" | sed -E 's#.*@([^/]+)/.*#\1#'): is ./laptop.sh db-up running, same Wi-Fi, firewall open? (data is kept locally meanwhile)"; fi
+
+  # Disk + tmux
+  free_gb=$(df -BG --output=avail "$DIR" | tail -1 | tr -dc '0-9')
+  if [ "${free_gb:-0}" -ge 10 ]; then ok "Disk: ${free_gb} GB free"
+  else warn "Disk: only ${free_gb} GB free (video ~1-2 GB/h, audio ~0.2 GB/h)"; fi
+  command -v tmux >/dev/null && ok "tmux installed" || bad "tmux missing: sudo apt install tmux"
+
+  if python3 -c "import sys,yaml; sys.path.insert(0,'.'); from noise_monitor.config import is_legacy; sys.exit(0 if is_legacy(yaml.safe_load(open('config.yaml')) or {}) else 1)" 2>/dev/null; then
+    warn "config.yaml is the old full-copy format: run ./nm migrate-config (keeps a backup)"
+  fi
+  if running; then warn "A recording is RUNNING now (./nm status)"; fi
+}
+
+# ---------------------------------------------------------------- start / stop
+cmd_start() {
+  if running; then echo "Already running. Use ./nm status, or ./nm stop first."; exit 1; fi
+  command -v tmux >/dev/null || { echo "tmux missing: sudo apt install tmux"; exit 1; }
+  local mode=collect notes=""
+  for a in "$@"; do
+    case "$a" in
+      --predict) mode=predict ;;
+      --collect) mode=collect ;;
+      *) notes="${notes:+$notes }$a" ;;
+    esac
+  done
+  mkdir -p "$LOG_DIR"
+  local log
+  log="$LOG_DIR/run_$(date +%Y%m%d_%H%M%S).log"
+  ln -sf "$(basename "$log")" "$LATEST"
+  local main="${NM_MAIN:-python3 -m noise_monitor.main}"
+  local runner="$LOG_DIR/.run.sh"
+  {
+    echo "source $(printf %q "$VENV/bin/activate")"
+    echo "export YOLO_AUTOINSTALL=false"
+    echo "cd $(printf %q "$DIR")"
+    echo "$main --mode $mode --notes $(printf %q "$notes") 2>&1 | tee -i -a $(printf %q "$log")"
+  } > "$runner"
+  tmux new-session -d -s "$SESSION" "bash $(printf %q "$runner")"
+  echo "Started (${mode} mode). Log: data/logs/$(basename "$log")"
+  sleep 8
+  if running; then
+    tail -n 6 "$log"
+    echo; echo "Running in the background. You can close SSH. ./nm status | ./nm log | ./nm stop"
+  else
+    echo "${R}It stopped right away. Last lines:${N}"; tail -n 20 "$log"; exit 1
+  fi
+}
+
+cmd_stop() {
+  if ! running; then echo "Not running."; exit 0; fi
+  echo "Stopping (saving the last vehicle and audio clips)..."
+  tmux send-keys -t "$SESSION" C-c
+  for _ in $(seq 1 40); do running || break; sleep 0.5; done
+  if running; then
+    warn "Still shutting down after 20 s; forcing it."
+    tmux kill-session -t "$SESSION"
+  fi
+  [ -f "$LATEST" ] && tail -n 4 "$LATEST"
+}
+
+cmd_status() {
+  if running; then echo "${G}${B}RUNNING${N}"; else echo "${Y}${B}NOT RUNNING${N}"; fi
+  if [ -f "$LATEST" ]; then
+    echo; echo "${B}Latest status${N}"
+    grep -E "fps \|" "$LATEST" | tail -n 1 | sed -E 's/^.*noise_monitor: /  /'
+    echo; echo "${B}Last 5 vehicles${N}"
+    grep "Vehicle:" "$LATEST" | tail -n 5 | sed -E 's/^([0-9-]+ [0-9:]+),[0-9]+ .*Vehicle: /  \1  /'
+    errors=$(grep -cE "ERROR|Traceback" "$LATEST" || true)
+    [ "$errors" -gt 0 ] && warn "$errors error line(s) in the log: ./nm log"
+  fi
+  echo; echo "${B}Data on disk${N}"
+  for d in data/video data/audio data/clips data/local.db; do
+    [ -e "$d" ] && printf "  %-16s %s\n" "$d" "$(du -sh "$d" 2>/dev/null | cut -f1)"
+  done
+  echo "  free: $(df -h --output=avail "$DIR" | tail -1 | tr -d ' ')"
+  if [ -f data/local.db ]; then
+    activate
+    py <<'EOF'
+import sqlite3
+c = sqlite3.connect("data/local.db")
+pend = c.execute("SELECT count(*) FROM outbox WHERE sent_at IS NULL").fetchone()[0]
+cols = [r[1] for r in c.execute("PRAGMA table_info(outbox)")]
+failed = c.execute("SELECT count(*) FROM outbox WHERE error IS NOT NULL").fetchone()[0] if "error" in cols else 0
+print(f"  rows waiting to sync to the database: {pend}" + (f"   (refused by database: {failed})" if failed else ""))
+EOF
+  fi
+}
+
+cmd_log() {
+  [ -f "$LATEST" ] || { echo "No log yet."; exit 0; }
+  echo "(Ctrl+C stops watching; recording keeps running)"
+  tail -n 30 -f "$LATEST"
+}
+
+# ---------------------------------------------------------------- main
+c="${1:-help}"; shift || true
+case "$c" in
+  check)        cmd_check ;;
+  start)        cmd_start "$@" ;;
+  stop)         cmd_stop ;;
+  status)       cmd_status ;;
+  log|logs)     cmd_log ;;
+  attach)       tmux attach -t "$SESSION" ;;
+  test-camera)  activate; python3 scripts/test_camera.py "$@" ;;
+  test-audio)   activate; python3 scripts/test_audio.py "$@" ;;
+  calibrate)    activate; python3 scripts/calibrate_mic.py "$@" ;;
+  check-mic)    activate; python3 scripts/check_mic.py --port "$(python3 -c "import sys; sys.path.insert(0,'.'); from noise_monitor.audio import find_serial_port; print(find_serial_port() or '/dev/ttyUSB0')")" "$@" ;;
+  av-sync)      activate; python3 scripts/av_sync_test.py "$@" ;;
+  replay-audio) activate; python3 scripts/replay_audio.py "$@" ;;
+  migrate-config) activate; python3 scripts/migrate_config.py ;;
+  set|get)      activate; python3 scripts/set_config.py "$@" ;;
+  export)       activate; python3 scripts/export_local_csv.py "$@" ;;
+  build-engine) activate; python3 scripts/export_tensorrt.py "$@" ;;
+  tests)        activate; python3 -m pytest tests -q "$@" ;;
+  help|-h|--help) usage ;;
+  *) echo "Unknown command: $c"; echo; usage; exit 1 ;;
+esac

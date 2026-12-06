@@ -1,0 +1,132 @@
+{
+ "model": {
+  "name": "bus vs car, spectrum shape only (48 bands)",
+  "trained_on": "864 training vehicles (51 buses)",
+  "test_auc": 0.869,
+  "test_buses_found": "18 of 21",
+  "test_cars_flagged": "70 of 222",
+  "exact_split": true
+ },
+ "clips": [
+  {
+   "file": "quiz_01.wav",
+   "label": "bus",
+   "session": "field1",
+   "t_pass": "2026-11-24T21:35:14.941995+00:00",
+   "event_uuid": "4738a75f-dcf8-4384-92d2-b2df07bfff01",
+   "isolated": true,
+   "speed_kmh": 8.4,
+   "direction": "right_to_left",
+   "model_centre": "BUS",
+   "model_centre_prob": 0.608
+  },
+  {
+   "file": "quiz_02.wav",
+   "label": "bus",
+   "session": "field2",
+   "t_pass": "2026-12-01T22:59:42.945007+00:00",
+   "event_uuid": "d42454d3-04c0-4d31-a5df-48e4ff56b062",
+   "isolated": true,
+   "speed_kmh": 0.3,
+   "direction": "left_to_right",
+   "model_centre": "CAR",
+   "model_centre_prob": 0.152
+  },
+  {
+   "file": "quiz_03.wav",
+   "label": "car",
+   "session": "field1",
+   "t_pass": "2026-11-24T21:40:18.181633+00:00",
+   "event_uuid": "d7818277-b5ee-4915-bc71-d49984d18182",
+   "isolated": true,
+   "speed_kmh": 13.0,
+   "direction": "right_to_left",
+   "model_centre": "CAR",
+   "model_centre_prob": 0.273
+  },
+  {
+   "file": "quiz_04.wav",
+   "label": "bus",
+   "session": "field2",
+   "t_pass": "2026-12-01T22:51:16.659052134+00:00",
+   "event_uuid": "added-review-105",
+   "isolated": true,
+   "speed_kmh": null,
+   "direction": "right_to_left",
+   "model_centre": "BUS",
+   "model_centre_prob": 0.919
+  },
+  {
+   "file": "quiz_05.wav",
+   "label": "car",
+   "session": "field2",
+   "t_pass": "2026-12-01T23:00:11.533281+00:00",
+   "event_uuid": "836b342d-49fb-4037-84ca-712ea2c31bc0",
+   "isolated": true,
+   "speed_kmh": null,
+   "direction": "right_to_left",
+   "model_centre": "CAR",
+   "model_centre_prob": 0.023
+  },
+  {
+   "file": "quiz_06.wav",
+   "label": "bus",
+   "session": "field2",
+   "t_pass": "2026-12-01T22:50:39.338959+00:00",
+   "event_uuid": "5af0b120-b60e-44b8-a5cb-fb072cdf973a",
+   "isolated": true,
+   "speed_kmh": 3.5,
+   "direction": "left_to_right",
+   "model_centre": "BUS",
+   "model_centre_prob": 0.997
+  },
+  {
+   "file": "quiz_07.wav",
+   "label": "car",
+   "session": "field2",
+   "t_pass": "2026-12-01T22:40:50.043306+00:00",
+   "event_uuid": "1e27d10c-ee4e-4c66-b387-a1a1cc5fd82e",
+   "isolated": true,
+   "speed_kmh": 13.4,
+   "direction": "left_to_right",
+   "model_centre": "CAR",
+   "model_centre_prob": 0.353
+  },
+  {
+   "file": "quiz_08.wav",
+   "label": "car",
+   "session": "field1",
+   "t_pass": "2026-11-24T21:40:25.547874+00:00",
+   "event_uuid": "0abb8e9e-3448-4ae2-bffd-0f4513cd7c2e",
+   "isolated": true,
+   "speed_kmh": 2.6,
+   "direction": "right_to_left",
+   "model_centre": "CAR",
+   "model_centre_prob": 0.141
+  },
+  {
+   "file": "quiz_09.wav",
+   "label": "car",
+   "session": "field2",
+   "t_pass": "2026-12-01T22:51:47.572836+00:00",
+   "event_uuid": "a732a038-e55c-43b1-aae0-98c340bb0b0a",
+   "isolated": true,
+   "speed_kmh": 47.1,
+   "direction": "right_to_left",
+   "model_centre": "CAR",
+   "model_centre_prob": 0.123
+  },
+  {
+   "file": "quiz_10.wav",
+   "label": "bus",
+   "session": "field2",
+   "t_pass": "2026-12-01T22:57:03.410114050+00:00",
+   "event_uuid": "added-review-108",
+   "isolated": true,
+   "speed_kmh": null,
+   "direction": "right_to_left",
+   "model_centre": "BUS",
+   "model_centre_prob": 0.958
+  }
+ ]
+}

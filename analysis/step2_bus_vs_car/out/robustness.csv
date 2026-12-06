@@ -1,0 +1,9 @@
+Check,"AUC, bus vs car",Buses
+Test set (all buses and cars),"0.86 [0.80, 0.93]",21
+"Both recordings, 10 time blocks","0.89 [0.87, 0.92]",72
+"Train day 1 (24 Nov), test day 2 (1 Dec)","0.90 [0.87, 0.93]",52
+"Train day 2 (1 Dec), test day 1 (24 Nov)","0.82 [0.75, 0.89]",20
+"Test set, near lane","0.83 [0.69, 0.95]",13
+"Test set, far lane","0.84 [0.72, 0.92]",8
+"Test set, day 1 (24 Nov)","0.73 [0.42, 0.94]",5
+"Test set, day 2 (1 Dec)","0.90 [0.83, 0.95]",16

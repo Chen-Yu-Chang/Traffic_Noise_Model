@@ -1,0 +1,8 @@
+Label check against video,Events
+"Camera said car, video shows a bus",7
+"Camera said car, video shows a truck",1
+Buses the camera did not log at all (added from video),11
+"Camera said truck, video shows a bus",6
+"Camera said truck, video shows a car, SUV, pickup or van",14
+"Camera said truck, video shows a truck",5
+"Camera said bus, video shows a bus",48

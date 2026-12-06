@@ -1,0 +1,4 @@
+Scoring rule,Buses with an alarm,Alarms,Alarms with a bus,Alarms without a bus,False alarms per minute
+Line crossing: alarm within 2 s of the bus crossing the count line,4 of 21,27,4,23,0.78
+In view: alarm while the camera tracks the bus (2 s margin),12 of 21,27,12,15,0.51
+"In view, plus hand-checked alarms where the video shows a bus the camera did not log then",12 of 21,27,14,13,0.44

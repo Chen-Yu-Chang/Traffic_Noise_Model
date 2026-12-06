@@ -1,0 +1,20 @@
+# Grafana reads this at startup: connects to the PostgreSQL container automatically.
+apiVersion: 1
+
+datasources:
+  - name: Noise DB
+    uid: noise-pg
+    type: grafana-postgresql-datasource
+    access: proxy
+    url: postgres:5432           # the "postgres" service in docker-compose.yml
+    user: noise
+    isDefault: true
+    editable: false
+    jsonData:
+      database: noise
+      sslmode: disable
+      postgresVersion: 1600
+      timescaledb: false
+      timeInterval: 125ms         # one dB value every 125 ms
+    secureJsonData:
+      password: ${POSTGRES_PASSWORD}

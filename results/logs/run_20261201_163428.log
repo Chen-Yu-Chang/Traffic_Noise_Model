@@ -1,0 +1,55 @@
+2026-12-01 16:34:29,196 INFO noise_monitor.camera: RealSense: RealSense D455 (serial 261522300493)
+2026-12-01 16:34:30,730 INFO noise_monitor.camera: Camera started: 848x480 @ 30 fps, depth=True
+2026-12-01 16:34:33,124 INFO noise_monitor.detector: CUDA OK: running YOLO on GPU (Orin)
+2026-12-01 16:34:33,126 INFO noise_monitor.detector: Detector ready: models/yolo11n.engine, classes=['bicycle', 'car', 'motorcycle', 'bus', 'truck']
+2026-12-01 16:34:33,133 INFO noise_monitor.database: Session 07d7c9c6-7862-4d32-88ea-066221cee922 started (collect mode)
+2026-12-01 16:34:33,336 INFO noise_monitor.database: Connected to PostgreSQL
+2026-12-01 16:34:34,981 INFO noise_monitor.audio: Audio: AUD1 stream OK on /dev/serial/by-id/usb-Silicon_Labs_CP2102_USB_to_UART_Bridge_Controller_0001-if00-port0 @ 921600
+2026-12-01 16:34:35,139 INFO noise_monitor.recorder: Recording video segment data/video/seg_20261201T213435Z.mp4
+Loading models/yolo11n.engine for TensorRT inference...
+[12/01/2026-16:34:35] [TRT] [I] Loaded engine size: 8 MiB
+[12/01/2026-16:34:35] [TRT] [W] Using an engine plan file across different models of devices is not recommended and is likely to affect performance or even cause errors.
+[12/01/2026-16:34:35] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +0, GPU +9, now: CPU 0, GPU 14 (MiB)
+[12/01/2026-16:34:35] [TRT] [E] IExecutionContext::enqueueV3: Error Code 1: CuTensor (Internal cuTensor permutate execute failed)
+[12/01/2026-16:34:35] [TRT] [E] [checkMacros.cpp::catchCudaError::212] Error Code 1: Cuda Runtime (operation failed due to a previous error during capture)
+2026-12-01 16:34:35,582 INFO noise_monitor: Shutting down...
+2026-12-01 16:34:46,719 WARNING noise_monitor.database: PostgreSQL sync paused: transaction commit at the wrong nesting level: <psycopg.Transaction (active) [INTRANS] (host=172.26.17.55 database=noise) at 0xfffee22f5510> (data is kept locally)
+2026-12-01 16:34:48,943 INFO noise_monitor.camera: Camera stopped
+2026-12-01 16:34:48,943 INFO noise_monitor: Done. 0 vehicle events this session. Not counted: none
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/victorvictor/Traffic_Noise_Monitor/noise_monitor/main.py", line 171, in <module>
+    main()
+  File "/home/victorvictor/Traffic_Noise_Monitor/noise_monitor/main.py", line 101, in main
+    detections = detector.track(frame.color)
+  File "/home/victorvictor/Traffic_Noise_Monitor/noise_monitor/detector.py", line 61, in track
+    results = self.model.track(
+  File "/home/victorvictor/noise-env/lib/python3.10/site-packages/ultralytics/engine/model.py", line 614, in track
+    return self.predict(source=source, stream=stream, **kwargs)
+  File "/home/victorvictor/noise-env/lib/python3.10/site-packages/ultralytics/engine/model.py", line 555, in predict
+    self.predictor.setup_model(model=self.model, verbose=is_cli)
+  File "/home/victorvictor/noise-env/lib/python3.10/site-packages/ultralytics/utils/torch_utils.py", line 100, in disable
+    return fn(*args, **kwargs)
+  File "/home/victorvictor/noise-env/lib/python3.10/site-packages/ultralytics/engine/predictor.py", line 466, in setup_model
+    self.model = AutoBackend(
+  File "/home/victorvictor/noise-env/lib/python3.10/site-packages/ultralytics/utils/torch_utils.py", line 100, in disable
+    return fn(*args, **kwargs)
+  File "/home/victorvictor/noise-env/lib/python3.10/site-packages/ultralytics/nn/autobackend.py", line 253, in __init__
+    self.backend = self._BACKEND_MAP[format](model, **backend_kwargs)
+  File "/home/victorvictor/noise-env/lib/python3.10/site-packages/ultralytics/nn/backends/base.py", line 105, in __init__
+    self.load_model(weight)
+  File "/home/victorvictor/noise-env/lib/python3.10/site-packages/ultralytics/nn/backends/tensorrt.py", line 123, in load_model
+    with torch.cuda.graph(graph, stream=stream):
+  File "/home/victorvictor/.local/lib/python3.10/site-packages/torch/cuda/graphs.py", line 268, in __exit__
+    self.cuda_graph.capture_end()
+  File "/home/victorvictor/.local/lib/python3.10/site-packages/torch/cuda/graphs.py", line 130, in capture_end
+    super().capture_end()
+torch.AcceleratorError: CUDA error: operation failed due to a previous error during capture
+Search for `cudaErrorStreamCaptureInvalidated' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+

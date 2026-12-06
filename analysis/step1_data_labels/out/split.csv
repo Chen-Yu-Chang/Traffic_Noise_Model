@@ -1,0 +1,4 @@
+Recording,Training minutes,Test minutes,Training cars / buses / trucks,Test cars / buses / trucks
+day 1 (24 Nov),21.6,8.0,204 / 15 / 1,79 / 5 / 0
+day 2 (1 Dec),57.4,21.4,609 / 36 / 2,143 / 16 / 3
+both,79.0,29.4,813 / 51 / 3,222 / 21 / 3

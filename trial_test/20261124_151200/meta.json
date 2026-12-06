@@ -1,0 +1,6 @@
+{
+  "fps": 30,
+  "seconds": 30.0,
+  "port": "/dev/ttyUSB0",
+  "protocol": "AUD1"
+}

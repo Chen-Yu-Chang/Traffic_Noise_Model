@@ -1,0 +1,40 @@
+{
+  "test": {
+    "mix": {
+      "Setting": "mixed in, level matched to our cars",
+      "Part": "test set",
+      "Public trucks found": "5 of 8",
+      "Field trucks found": "1 of 3",
+      "Public cars called truck (control)": "3 of 8",
+      "Field cars called truck": "17 of 222",
+      "Buses called truck": "1 of 21",
+      "AUC truck vs all others": "0.83 [0.67, 0.94]",
+      "AUC truck vs public cars (control)": "0.62 [0.33, 0.92]",
+      "AUC bus vs car": "0.86 [0.80, 0.91]"
+    },
+    "low": {
+      "Setting": "mixed in, each clip lowered by a random 5-10 dB",
+      "Part": "test set",
+      "Public trucks found": "5 of 8",
+      "Field trucks found": "0 of 3",
+      "Public cars called truck (control)": "4 of 8",
+      "Field cars called truck": "34 of 222",
+      "Buses called truck": "2 of 21",
+      "AUC truck vs all others": "0.74 [0.61, 0.86]",
+      "AUC truck vs public cars (control)": "0.49 [0.18, 0.77]",
+      "AUC bus vs car": "0.87 [0.81, 0.93]"
+    },
+    "alone": {
+      "Setting": "clips alone, equalised to our cars",
+      "Part": "test set",
+      "Public trucks found": "5 of 8",
+      "Field trucks found": "0 of 3",
+      "Public cars called truck (control)": "7 of 8",
+      "Field cars called truck": "11 of 222",
+      "Buses called truck": "1 of 21",
+      "AUC truck vs all others": "0.88 [0.77, 0.96]",
+      "AUC truck vs public cars (control)": "0.43 [0.15, 0.72]",
+      "AUC bus vs car": "0.87 [0.81, 0.92]"
+    }
+  }
+}

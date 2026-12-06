@@ -1,0 +1,6 @@
+All data,Buses,Cars,"Bus minus car, median pass-by level (dB)",Buses louder than the median car
+Near lane,41,183,"6.5 [5.0, 8.5]",90%
+Far lane,31,852,"6.1 [4.2, 7.6]",90%
+Both lanes pooled,72,1035,"7.1 [6.1, 8.4]",92%
+day 1 (24 Nov),20,283,"5.8 [2.0, 7.4]",85%
+day 2 (1 Dec),52,752,"7.8 [6.7, 9.5]",94%

@@ -1,0 +1,9 @@
+# For analysis/analyze.py on your laptop:  python3 -m pip install -r analysis/requirements.txt
+numpy
+pandas>=2.0
+scipy
+scikit-learn
+matplotlib
+# optional, only for --yamnet (pretrained Google audio model):
+# tensorflow
+# tensorflow-hub

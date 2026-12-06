@@ -1,0 +1,5 @@
+ended_at,latitude,location_name,longitude,mode,notes,session_id,started_at
+2026-11-24T20:27:56.961516+00:00,,Lab Trial,,collect,labtest1,6e5d661d-9d80-484a-8f12-3495d1d3c6de,2026-11-24T20:26:26.566772+00:00
+2026-11-24T21:41:35.338713+00:00,,Forbes Ave at Tepper,,collect,"field 1, 4pm",3079ed1f-81cf-4743-bf59-99760ec28fda,2026-11-24T21:11:57.124154+00:00
+2026-12-01T21:34:35.845318+00:00,,Forbes Ave at Tepper1,,collect,"field 2, 4pm",07d7c9c6-7862-4d32-88ea-066221cee922,2026-12-01T21:34:33.128509+00:00
+2026-12-01T23:00:20.556243+00:00,,Forbes Ave at Tepper1,,collect,upload,91d930cd-203a-4e2c-b57a-7f7fc9e628ce,2026-12-01T21:41:29.054890+00:00

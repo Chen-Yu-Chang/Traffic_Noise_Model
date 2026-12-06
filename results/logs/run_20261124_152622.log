@@ -1,0 +1,35 @@
+2026-11-24 15:26:22,689 INFO noise_monitor.camera: RealSense: RealSense D455 (serial 261522300493)
+2026-11-24 15:26:24,229 INFO noise_monitor.camera: Camera started: 848x480 @ 30 fps, depth=True
+2026-11-24 15:26:26,555 INFO noise_monitor.detector: CUDA OK: running YOLO on GPU (Orin)
+2026-11-24 15:26:26,557 INFO noise_monitor.detector: Detector ready: models/yolo11n.engine, classes=['bicycle', 'car', 'motorcycle', 'bus', 'truck']
+2026-11-24 15:26:26,567 INFO noise_monitor.database: Session 6e5d661d-9d80-484a-8f12-3495d1d3c6de started (collect mode)
+2026-11-24 15:26:26,881 INFO noise_monitor.database: Connected to PostgreSQL
+2026-11-24 15:26:28,366 INFO noise_monitor.audio: Audio: AUD1 stream OK on /dev/serial/by-id/usb-Silicon_Labs_CP2102_USB_to_UART_Bridge_Controller_0001-if00-port0 @ 921600
+2026-11-24 15:26:28,543 INFO noise_monitor.recorder: Recording video segment data/video/seg_20261124T202628Z.mp4
+Loading models/yolo11n.engine for TensorRT inference...
+[11/24/2026-15:26:28] [TRT] [I] Loaded engine size: 8 MiB
+[11/24/2026-15:26:28] [TRT] [W] Using an engine plan file across different models of devices is not recommended and is likely to affect performance or even cause errors.
+[11/24/2026-15:26:28] [TRT] [I] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +0, GPU +9, now: CPU 0, GPU 14 (MiB)
+2026-11-24 15:26:38,564 INFO noise_monitor: 10.4 fps | active tracks 1 | events 0 | not counted: none | DB online, 22 queued | 75.2 dBA | mic 16000 Hz | lost 0 | crc 0 | clips 0
+2026-11-24 15:26:39,499 INFO noise_monitor: Vehicle: car      #2    speed=0 km/h  closest=0.4 m  left_to_right
+2026-11-24 15:26:39,550 INFO noise_monitor.audio: Audio clip saved: car_20261124T202634_2059d3c3.wav
+2026-11-24 15:26:47,835 INFO noise_monitor: Vehicle: car      #4    speed=1 km/h  closest=0.4 m  left_to_right
+2026-11-24 15:26:47,916 INFO noise_monitor.audio: Audio clip saved: car_20261124T202642_eff23335.wav
+2026-11-24 15:26:48,567 INFO noise_monitor: 15.0 fps | active tracks 0 | events 2 | not counted: none | DB online, 12 queued | 75.1 dBA | mic 16000 Hz | lost 0 | crc 0 | clips 1
+2026-11-24 15:26:55,705 INFO noise_monitor: Vehicle: car      #8    speed=0 km/h  closest=0.4 m  left_to_right
+2026-11-24 15:26:55,767 INFO noise_monitor.audio: Audio clip saved: car_20261124T202650_97228e6a.wav
+2026-11-24 15:26:58,571 INFO noise_monitor: 15.0 fps | active tracks 1 | events 3 | not counted: stationary 2 | DB online, 4 queued | 78.2 dBA | mic 16000 Hz | lost 0 | crc 0 | clips 3
+2026-11-24 15:27:08,575 INFO noise_monitor: 15.0 fps | active tracks 0 | events 3 | not counted: stationary 3 | DB online, 15 queued | 74.0 dBA | mic 16000 Hz | lost 0 | crc 0 | clips 3
+2026-11-24 15:27:08,982 WARNING noise_monitor.audio: 256 samples (16 ms) lost on the USB link; filled with silence
+2026-11-24 15:27:11,904 WARNING noise_monitor.audio: 256 samples (16 ms) lost on the USB link; filled with silence
+2026-11-24 15:27:11,906 WARNING noise_monitor.audio: 1 corrupted audio frame(s) discarded (CRC)
+2026-11-24 15:27:16,982 INFO noise_monitor: Vehicle: car      #18   speed=0 km/h  closest=0.4 m  left_to_right
+2026-11-24 15:27:17,035 INFO noise_monitor.audio: Audio clip saved: car_20261124T202711_105b872e.wav
+2026-11-24 15:27:18,580 INFO noise_monitor: 15.0 fps | active tracks 0 | events 4 | not counted: stationary 3 | DB online, 8 queued | 59.3 dBA | mic 16000 Hz | lost 512 | crc 1 | clips 4
+2026-11-24 15:27:28,584 INFO noise_monitor: 15.0 fps | active tracks 0 | events 4 | not counted: stationary 3 | DB online, 15 queued | 72.1 dBA | mic 16000 Hz | lost 512 | crc 1 | clips 4
+2026-11-24 15:27:31,070 INFO noise_monitor.audio: Audio clip saved: background_20261124T202726_a846c7e4.wav
+2026-11-24 15:27:38,588 INFO noise_monitor: 15.0 fps | active tracks 0 | events 4 | not counted: stationary 3 | DB online, 7 queued | 60.9 dBA | mic 16000 Hz | lost 512 | crc 1 | clips 5
+2026-11-24 15:27:48,592 INFO noise_monitor: 15.0 fps | active tracks 0 | events 4 | not counted: stationary 3 | DB online, 17 queued | 61.9 dBA | mic 16000 Hz | lost 512 | crc 1 | clips 5
+2026-11-24 15:27:56,730 INFO noise_monitor: Shutting down...
+2026-11-24 15:27:59,975 INFO noise_monitor.camera: Camera stopped
+2026-11-24 15:27:59,975 INFO noise_monitor: Done. 4 vehicle events this session. Not counted: {'stationary': 3}

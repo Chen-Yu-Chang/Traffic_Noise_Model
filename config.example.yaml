@@ -1,0 +1,14 @@
+# Starting point for config.yaml (copied automatically if config.yaml is missing).
+# Your settings. Only put here what you want to change; everything else comes
+# from config.default.yaml. Change values with:  ./nm set <key> <value>
+#   e.g.  ./nm set site.location_name "Forbes Ave at Morewood"
+
+site:
+  location_name: "Forbes Ave near campus"
+database:
+  postgres_dsn: ""          # local-only. ./laptop.sh connect-db fills this in for you
+recording:
+  video: false              # true = also save annotated video (collect mode)
+audio:
+  enabled: true
+  calibration_offset_db: 123.01   # ./nm calibrate updates this

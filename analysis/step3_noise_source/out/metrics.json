@@ -1,0 +1,23 @@
+{
+  "day_db": {
+    "day 1 (24 Nov)": 9.0,
+    "day 2 (1 Dec)": 7.3,
+    "both days": 7.3
+  },
+  "louder": "20 of 21",
+  "louder_by_day": {
+    "day 1 (24 Nov)": "4 of 5",
+    "day 2 (1 Dec)": "16 of 16",
+    "both days": "20 of 21"
+  },
+  "n_bus_by_day": {
+    "day 1 (24 Nov)": 5,
+    "day 2 (1 Dec)": 16,
+    "both days": 21
+  },
+  "mic_only": "6.0 [3.8, 7.5]",
+  "near": "6.5 [5.0, 8.5]",
+  "far": "6.1 [4.2, 7.6]",
+  "pooled": "7.1 [6.1, 8.4]",
+  "bus_share": "6.5%"
+}

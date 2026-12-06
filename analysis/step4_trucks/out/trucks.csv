@@ -1,0 +1,6 @@
+Method,"AUC, truck vs car",Trucks above 90% of cars
+"Spectral model, 10 time blocks","0.54 [0.28, 0.81]",1 of 6
+"Spectral model, each truck left out in turn","0.79 [0.59, 0.94]",2 of 6
+"Low-frequency minus tyre-band level, one feature, no training","0.85 [0.70, 0.98]",3 of 6
+"PANNs 'Truck' output, no training (raw audio)","0.70 [0.34, 0.94]",3 of 6
+"PANNs 'Truck' output, no training (preprocessed audio)","0.73 [0.38, 0.99]",3 of 6

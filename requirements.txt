@@ -1,0 +1,16 @@
+# Install PyTorch + torchvision for Jetson FIRST (see README), then:
+#   pip install -r requirements.txt
+ultralytics>=8.3
+pyrealsense2>=2.55
+psycopg[binary]>=3.1
+pyyaml
+numpy>=2.0,<2.3
+scipy>=1.13,<1.16       # A-weighting filter. Must be in the venv: the apt scipy (1.8) breaks with NumPy 2
+pyserial>=3.5           # reads the ESP32 over USB
+opencv-python   # skip if the JetPack OpenCV is already importable
+pytest          # only for running tests/
+
+# Not pip (system setup):
+#   sudo usermod -aG dialout $USER     # serial port access, log in again afterwards
+#   sudo apt install ffmpeg tmux       # av_sync_test.py video with sound; ./nm start
+#   flash esp32/esp32_mic_framed to the ESP32 (framed "AUD1" stream)

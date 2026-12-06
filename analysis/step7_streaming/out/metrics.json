@@ -1,0 +1,37 @@
+{
+  "minutes": 29.412494949499767,
+  "per_vehicle_auc": [
+    0.8510296010296011,
+    0.7780397732935631,
+    0.9196082670467018
+  ],
+  "found_range": "12 to 19 of 21",
+  "fa_range": "0.51 to 1.29",
+  "in_view": {
+    "Scoring rule": "In view: alarm while the camera tracks the bus (2 s margin)",
+    "Buses with an alarm": "12 of 21",
+    "Alarms": 27,
+    "Alarms with a bus": 12,
+    "Alarms without a bus": 15,
+    "False alarms per minute": "0.51"
+  },
+  "crossing": {
+    "Scoring rule": "Line crossing: alarm within 2 s of the bus crossing the count line",
+    "Buses with an alarm": "4 of 21",
+    "Alarms": 27,
+    "Alarms with a bus": 4,
+    "Alarms without a bus": 23,
+    "False alarms per minute": "0.78"
+  },
+  "with_review": {
+    "Scoring rule": "In view, plus hand-checked alarms where the video shows a bus the camera did not log then",
+    "Buses with an alarm": "12 of 21",
+    "Alarms": 27,
+    "Alarms with a bus": 14,
+    "Alarms without a bus": 13,
+    "False alarms per minute": "0.44"
+  },
+  "threshold_percentile": 97,
+  "reviewed_total": 12,
+  "reviewed_bus": 7
+}

@@ -1,0 +1,6 @@
+Alarm level (percentile of training scores),Training audio: F1 of alarms,Test audio: buses with an alarm while in view,Alarms,Alarms with no bus in view,False alarms per minute
+85,0.41,20 of 21,91,58,1.97
+90,0.50,19 of 21,62,38,1.29
+93,0.53,18 of 21,42,23,0.78
+95,0.54,16 of 21,38,21,0.71
+97,0.55,12 of 21,27,15,0.51
